@@ -1,0 +1,29 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - PROGRESS NOTE
+Patient: VANCE, HAROLD M.   MRN SYN-0042187   DOS: 10/14/2026
+Provider: Elena Ruiz, MD
+
+S: 68M w/ HCC s/p MWA 7/2026 (MRI 8/12 no residual), compensated cirrhosis, DM, HTN for 2-mo f/u. Feels "ok, a little worn out." Back strain last month, better. Eating better. Denies abd pain, jaundice, confusion, melena. Some lightheadedness on standing in the mornings. Declines flu shot today ("feel run down, next time").
+
+MEDS (reviewed, reconciled from EHR list): metformin 1000 BID, empagliflozin 10 daily, lisinopril 10 daily, carvedilol 6.25 BID, atorvastatin 20 daily, acetaminophen PRN.
+
+O: BP 118/70 (standing 106/66) HR 74 Wt 93.6 kg
+Gen NAD. Anicteric. MMM slightly dry. Abd soft NT, no ascites. No edema. No asterixis.
+Labs today: Na 134 (L), K 5.3 (H), Cr 1.3 (prior 0.9), eGFR 58, AFP 6.8, Alb 3.5, Tbili 1.0, INR 1.2, Plt 101, Hgb 12.6.
+UA: no protein, no blood.
+
+A/P:
+1. Rise in creatinine 0.9 -> 1.3 with hyperkalemia, mild hyponatremia - likely prerenal/volume depletion in setting of reduced PO intake + SGLT2i + ACEi. Mild orthostasis.
+   - Hold empagliflozin x 1 week, encourage fluids.
+   - Repeat BMP in 1 week.
+   - Continue lisinopril for now; consider dose reduction if K stays high.
+   - Avoid nephrotoxins.
+2. HCC s/p MWA - AFP normalized. Next MRI 11/12.
+   - Transplant referral - still pending per pt. Will re-send.
+3. Cirrhosis - Child-Pugh A6 today (albumin 3.5). Stable.
+4. T2DM - holding SGLT2i; BG goals <180 for this week.
+5. HTN - BP soft, see above.
+6. HM - flu shot deferred by pt.
+
+RTC 4 wks.
+E. Ruiz MD

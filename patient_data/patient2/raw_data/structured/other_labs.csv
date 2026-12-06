@@ -1,0 +1,20 @@
+collected_date,resulted_date,test_name,loinc,result,units,reference_range,flag,acknowledged_by,comment
+2009-05-12,2009-05-14,HBsAg,5196-1,Reactive,,Nonreactive,A,,Prenatal screening (outside)
+2019-04-10,2019-04-11,HBsAg,5196-1,Reactive,,Nonreactive,A,Elena Ruiz MD,
+2019-04-10,2019-04-11,HBeAg,13954-3,Nonreactive,,Nonreactive,,Elena Ruiz MD,
+2019-04-10,2019-04-11,Anti-HBe,22322-2,Reactive,,,,Elena Ruiz MD,
+2019-04-10,2019-04-11,Hepatitis A IgG antibody,40724-7,Nonreactive,,,,Elena Ruiz MD,Not immune
+2019-04-10,2019-04-11,HCV antibody,16128-1,Nonreactive,,Nonreactive,,Elena Ruiz MD,
+2021-04-13,2021-04-14,LDL cholesterol,13457-7,162,mg/dL,<100,H,Elena Ruiz MD,
+2023-06-20,2023-06-21,25-OH vitamin D,1989-3,18,ng/mL,30-100,L,Elena Ruiz MD,
+2024-01-23,2024-01-30,HBV genotype,32366-7,C,,,,Tomas Lindqvist MD,
+2024-01-23,2024-01-24,HBsAg quantitative,,3800,IU/mL,,,Tomas Lindqvist MD,
+2024-02-06,2024-02-06,Liver stiffness (FibroScan),,9.6,kPa,<7.0,H,Tomas Lindqvist MD,IQR/median 14%; CAP 285 dB/m
+2025-09-09,2025-09-10,LDL cholesterol,13457-7,94,mg/dL,<100,,Elena Ruiz MD,
+2026-03-10,2026-03-10,Liver stiffness (FibroScan),,7.4,kPa,<7.0,H,Elena Ruiz MD,CAP 271 dB/m
+2026-08-04,2026-08-05,Rheumatoid factor,11572-5,88,IU/mL,<14,H,Elena Ruiz MD,
+2026-08-04,2026-08-05,Anti-CCP antibody,53027-9,210,U/mL,<20,H,Elena Ruiz MD,
+2026-08-04,2026-08-04,C-reactive protein,1988-5,2.4,mg/dL,<0.5,H,Elena Ruiz MD,
+2026-08-04,2026-08-04,ESR,4537-7,46,mm/h,0-30,H,Elena Ruiz MD,
+2026-08-04,2026-08-05,TSH,3016-3,1.8,mIU/L,0.4-4.0,,Elena Ruiz MD,
+2026-10-06,2026-10-12,HBV DNA quantitative,29615-2,4200000,IU/mL,Not detected,H,,SEND-OUT. Result in PCP inbox; NOT acknowledged

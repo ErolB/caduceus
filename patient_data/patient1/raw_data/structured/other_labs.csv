@@ -1,0 +1,18 @@
+collected_date,test_name,loinc,result,units,reference_range,flag,comment
+2016-03-22,HCV RNA quantitative,11011-4,2100000,IU/mL,Not detected,H,Pre-treatment (outside)
+2016-03-22,HCV genotype,32286-7,1a,,,,Outside lab
+2019-07-22,HCV RNA quantitative,11011-4,Not detected,IU/mL,Not detected,,SVR12
+2019-07-15,Liver stiffness (FibroScan),,14.8,kPa,<7.0,H,Consistent with cirrhosis (F4)
+2021-05-18,Hepatitis A total antibody,13951-9,Reactive,,Nonreactive,,Immune
+2021-05-18,Lipid panel - LDL,13457-7,128,mg/dL,<100,H,
+2025-11-18,Lipid panel - LDL,13457-7,84,mg/dL,<100,,
+2025-11-18,Urine albumin/creatinine ratio,9318-7,22,mg/g,<30,,
+2026-06-10,HBsAg,5196-1,Nonreactive,,Nonreactive,,
+2026-06-10,Anti-HBc total,16933-4,Reactive,,Nonreactive,A,Isolated core antibody
+2026-06-10,Anti-HBs,16935-9,<5,mIU/mL,>=10 immune,L,Not immune
+2026-06-10,HBV DNA,29615-2,Not detected,IU/mL,Not detected,,
+2026-06-10,HIV 1/2 Ag/Ab,56888-1,Nonreactive,,Nonreactive,,Transplant workup
+2026-06-10,AFP-L3%,1835-8,12.1,%,<10,H,
+2026-06-10,DCP (PIVKA-II),,64,mAU/mL,<40,H,
+2026-07-08,Type and screen,,O pos; antibody screen negative,,,,Pre-procedure
+2026-10-14,Urinalysis,,Negative protein; no blood; SG 1.022,,,,

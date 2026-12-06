@@ -1,0 +1,36 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD OUTPATIENT IMAGING
+EXAM: MRI ABDOMEN WITHOUT AND WITH IV CONTRAST (LIVER PROTOCOL, EXTRACELLULAR GADOLINIUM)
+DATE: 05/28/2026
+PATIENT: VANCE, HAROLD M.   MRN: SYN-0042187
+ORDERING: Elena Ruiz, MD
+INDICATION: Cirrhosis; new 2.6 cm segment VI lesion on US; AFP 38.2.
+
+COMPARISON: US 05/12/2026.
+
+TECHNIQUE: Multiplanar multisequence MRI including T1 in/opposed-phase, T2, DWI, and dynamic post-contrast imaging (late arterial, portal venous, 3-min delayed phases). 15 mL gadoterate.
+
+FINDINGS:
+LIVER: Nodular contour, caudate hypertrophy, consistent with cirrhosis. No significant steatosis.
+
+Observation 1 - Segment VI: 2.8 x 2.5 cm. Nonrim arterial phase hyperenhancement (APHE), nonperipheral washout on portal venous and delayed phases, and enhancing capsule. Mildly T2 hyperintense; restricted diffusion. No tumor in vein. LI-RADS 5 (definitely HCC).
+
+Observation 2 - Segment VIII (subcapsular, dome): 1.6 x 1.4 cm. Nonrim APHE, nonperipheral washout, and enhancing capsule. Not seen on prior US (dome incompletely evaluated). LI-RADS 5 (definitely HCC).
+
+No additional observations >= 1 cm. Several sub-centimeter arterial-phase flash-filling foci without washout, likely perfusion alterations.
+
+VASCULATURE: Main, right, and left portal veins patent without tumor thrombus or bland thrombus. Hepatic veins patent. Paraumbilical vein recanalized. Small gastroesophageal varices.
+
+SPLEEN: 14.1 cm.
+BILIARY: No ductal dilatation.
+OTHER: No ascites. No suspicious abdominal lymphadenopathy (porta hepatis node 9 mm short axis, likely reactive). Adrenals, pancreas, kidneys unremarkable. Visualized lung bases clear. No suspicious osseous lesion.
+
+IMPRESSION:
+1. Two LI-RADS 5 observations, diagnostic of hepatocellular carcinoma:
+   - Segment VI, 2.8 cm
+   - Segment VIII, 1.6 cm
+2. No macrovascular invasion. No extrahepatic disease in the abdomen.
+3. Cirrhosis with portal hypertension (splenomegaly, varices, recanalized paraumbilical vein).
+Tumor burden within Milan criteria (<= 3 lesions, each <= 3 cm). Recommend multidisciplinary discussion and chest CT for staging.
+
+Electronically signed: J. Okonkwo, MD (Abdominal Imaging) 05/28/2026

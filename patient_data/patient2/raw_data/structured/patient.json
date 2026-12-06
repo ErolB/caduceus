@@ -1,0 +1,22 @@
+{
+  "resourceType": "Patient",
+  "id": "SYN-0058314",
+  "meta": { "tag": [{ "code": "SYNTHETIC", "display": "Synthetic test data - not a real patient" }] },
+  "identifier": [{ "system": "urn:riverside-im:mrn", "value": "SYN-0058314" }],
+  "name": [{ "family": "Tran", "given": ["Linh", "T."] }],
+  "gender": "female",
+  "birthDate": "1974-08-22",
+  "address": [{ "line": ["200 Example Avenue"], "city": "Springfield", "state": "XX", "postalCode": "00000" }],
+  "maritalStatus": { "text": "Married" },
+  "communication": [
+    { "language": { "text": "English" }, "preferred": true },
+    { "language": { "text": "Vietnamese" }, "preferred": false }
+  ],
+  "generalPractitioner": [{ "display": "Elena Ruiz, MD - Riverside Internal Medicine Associates" }],
+  "contact": [{ "relationship": [{ "text": "Spouse" }], "name": { "text": "Minh Tran" } }],
+  "extension": [
+    { "url": "birthCountry", "valueString": "Vietnam (immigrated 1998)" },
+    { "url": "insurance", "valueString": "Commercial employer plan; carrier changed 2026-07-01" },
+    { "url": "occupation", "valueString": "Dental office manager" }
+  ]
+}

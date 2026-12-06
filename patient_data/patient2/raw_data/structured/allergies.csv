@@ -1,0 +1,3 @@
+allergy_id,agent,category,reaction,severity,onset,status,source
+A01,Penicillin,medication,Hives,moderate,childhood,active,patient reported
+A02,No known food allergies,food,,,,active,patient reported

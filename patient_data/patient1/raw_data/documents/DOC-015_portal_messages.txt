@@ -1,0 +1,43 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+PATIENT PORTAL MESSAGE LOG - VANCE, HAROLD M. (MRN SYN-0042187)
+
+------------------------------------------------------------
+05/13/2026 08:02  FROM: Patient   TO: Dr. Ruiz
+Subject: ultrasound
+Someone called and said the ultrasound found something on my liver. Is it cancer?? Linda and I didn't sleep. Can I come in sooner than the 19th?
+
+05/13/2026 11:47  FROM: M. Greene, RN   TO: Patient
+Hi Mr. Vance, Dr. Ruiz reviewed the ultrasound. There is a spot that needs a more detailed scan (MRI) before we can say what it is. Your appointment on 5/19 is the first available. Please call if you have pain, fever, yellow skin or eyes, or confusion.
+
+------------------------------------------------------------
+06/25/2026 14:20  FROM: Patient   TO: Dr. Ruiz
+Subject: ablation date
+They set the ablation for July 8. Do I stop my diabetes pills before? Dr. Lindqvist's office said ask you.
+
+06/25/2026 16:05  FROM: Elena Ruiz, MD   TO: Patient
+Hold metformin the morning of the procedure and empagliflozin for 3 days before (last dose 7/4). Keep taking carvedilol and lisinopril unless IR tells you otherwise. Check your sugars twice a day while off them.
+
+------------------------------------------------------------
+07/21/2026 09:33  FROM: Linda Vance (proxy)   TO: Dr. Ruiz
+Subject: transplant
+Harold hasn't heard anything from the transplant center. Who do we call?
+
+07/22/2026 10:10  FROM: Front desk   TO: Proxy
+We have sent a status request to the transplant center and will let you know.
+[No further reply documented]
+
+------------------------------------------------------------
+10/02/2026 19:41  FROM: Patient   TO: Dr. Ruiz
+Subject: back
+FYI I hurt my back with mulch last week and went to the urgent care. They gave me a muscle relaxer and ibuprofen which is helping a lot. Back is better.
+
+10/03/2026 09:15  FROM: M. Greene, RN   TO: Patient
+Glad you are feeling better! Let us know if the pain comes back. See you at your 10/14 appointment.
+
+------------------------------------------------------------
+11/03/2026 07:58  FROM: Patient   TO: Dr. Ruiz
+Subject: stomach
+I stopped the ibuprofen last Thursday because my stomach was burning. Had one day of darker poop over the weekend, but it's normal color now. I feel ok just tired. Do I still need the MRI on the 12th?
+
+11/03/2026 13:22  FROM: M. Greene, RN   TO: Patient
+Yes, please keep the MRI on 11/12, and labs that day too. Take Tums as needed for the burning.

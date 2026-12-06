@@ -1,0 +1,27 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD OUTPATIENT IMAGING
+EXAM: MRI ABDOMEN WITHOUT AND WITH IV CONTRAST (LIVER PROTOCOL)     DATE: 11/12/2026
+PATIENT: VANCE, HAROLD M.   MRN: SYN-0042187
+ORDERING: Karen Mendez, MD
+INDICATION: HCC s/p MWA 07/08/2026. Surveillance.
+
+COMPARISON: MRI 08/12/2026, 05/28/2026.
+
+FINDINGS:
+Segment VI ablation zone: Involuting, now 4.0 x 3.6 cm. No enhancement. LR-TR Nonviable.
+
+Segment VIII ablation zone: 3.0 x 2.7 cm. Previously seen thin rim enhancement at the posterior-superior margin has resolved. No nodular arterial enhancement or washout. LR-TR Nonviable.
+
+NEW: 0.8 cm arterial-phase hyperenhancing focus in segment II, without washout or capsule, not clearly seen previously. Not visible on T2 or DWI. LI-RADS 3 (intermediate probability of malignancy).
+
+Portal and hepatic veins patent. Spleen 14.2 cm. Resolved right pleural effusion. No ascites. No lymphadenopathy.
+Lung bases: The previously noted RLL nodule is not included in the field of view.
+
+IMPRESSION:
+1. Both ablation zones LR-TR Nonviable.
+2. New 0.8 cm segment II LR-3 observation; recommend continued multiphasic MRI in 3 months (LI-RADS 3: repeat or alternative imaging in 3-6 months).
+3. Stable features of cirrhosis/portal hypertension.
+
+Electronically signed: J. Okonkwo, MD 11/12/2026
+
+Same-day labs: AFP 5.9, Cr 1.1, K 4.9, Na 136, Hgb 12.8, Plt 100.

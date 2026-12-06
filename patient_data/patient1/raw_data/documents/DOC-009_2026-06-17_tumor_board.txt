@@ -1,0 +1,24 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+MULTIDISCIPLINARY LIVER TUMOR BOARD - SUMMARY
+Date: 06/17/2026
+Patient: Harold M. Vance   MRN SYN-0042187   Age 68   Presenter: T. Lindqvist, MD (Hepatology)
+
+Attendees: Hepatology (Lindqvist), Interventional Radiology (Mendez), Hepatobiliary Surgery (Abrams), Medical Oncology (Fairbanks), Abdominal Radiology (Okonkwo), Transplant Hepatology (by video), Nurse Navigator.
+
+CASE SUMMARY:
+Compensated cirrhosis (post-HCV SVR, prior EtOH, metabolic). Child-Pugh A5, MELD 9, ALBI 2, ECOG 0. Clinically significant portal hypertension (Plt 97K, splenomegaly, varices).
+Imaging (MRI 5/28/26) reviewed by radiology at the conference: LR-5 seg VI 2.8 cm; LR-5 seg VIII 1.6 cm subcapsular near dome. No macrovascular invasion. CT chest: no mets (4 mm RLL nodule, nonspecific).
+AFP 41.7; AFP-L3 12.1%; DCP 64.
+Stage: AJCC 8th T2N0M0 (Stage II); BCLC A; within Milan.
+
+DISCUSSION:
+- Surgery: two-segment resection not favored given portal hypertension and risk of post-hepatectomy decompensation.
+- IR: both lesions are amenable to percutaneous microwave ablation (MWA). Seg VIII dome lesion: use an intercostal approach with artificial pleural effusion if needed. Seg VI lesion is >1 cm from the gallbladder and large vessels.
+- Transplant: candidate within Milan; age 68, diabetes, coronary calcification on CT -> will need cardiac evaluation. Recommend referral now; ablation as bridge/definitive therapy.
+- Med Onc: no role for systemic therapy at this time.
+
+CONSENSUS RECOMMENDATION:
+1. Percutaneous microwave ablation of segment VI and segment VIII lesions in a single session.
+2. Referral to liver transplant center for evaluation (cardiac stress testing part of workup).
+3. Post-ablation multiphasic MRI at 4-6 weeks, then every 3 months x 2 years; AFP every 3 months.
+4. Re-present at tumor board if residual/recurrent disease.

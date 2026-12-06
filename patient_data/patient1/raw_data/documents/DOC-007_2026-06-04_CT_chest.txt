@@ -1,0 +1,22 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD OUTPATIENT IMAGING
+EXAM: CT CHEST WITH IV CONTRAST        DATE: 06/04/2026
+PATIENT: VANCE, HAROLD M.   MRN: SYN-0042187
+ORDERING: Elena Ruiz, MD
+INDICATION: Newly diagnosed hepatocellular carcinoma; staging.
+
+COMPARISON: None.
+
+FINDINGS:
+LUNGS/AIRWAYS: Mild centrilobular emphysema, upper lobe predominant. 4 mm solid nodule right lower lobe (series 4, image 212). No other pulmonary nodules. No consolidation or effusion.
+MEDIASTINUM: No lymphadenopathy. Heart normal in size. Mild coronary artery calcification (LAD). No pericardial effusion.
+UPPER ABDOMEN: Cirrhotic liver; known segment VIII observation partially imaged. Splenomegaly.
+BONES: Degenerative changes of thoracic spine. No lytic or blastic lesion.
+
+IMPRESSION:
+1. No evidence of thoracic metastatic disease.
+2. 4 mm solid RLL pulmonary nodule, likely benign. In a patient with known malignancy, recommend follow-up CT chest in 3-6 months, or attention on subsequent staging exams. (Former smoker; Fleischner criteria for high-risk patient would recommend optional CT at 12 months.)
+3. Mild emphysema.
+4. Coronary artery calcification.
+
+Electronically signed: M. Haddad, MD (Thoracic Imaging) 06/04/2026

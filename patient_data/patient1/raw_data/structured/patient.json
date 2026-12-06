@@ -1,0 +1,19 @@
+{
+  "resourceType": "Patient",
+  "id": "SYN-0042187",
+  "meta": { "tag": [{ "code": "SYNTHETIC", "display": "Synthetic test data - not a real patient" }] },
+  "identifier": [{ "system": "urn:riverside-im:mrn", "value": "SYN-0042187" }],
+  "name": [{ "family": "Vance", "given": ["Harold", "M."] }],
+  "gender": "male",
+  "birthDate": "1958-03-14",
+  "address": [{ "line": ["100 Example Lane"], "city": "Springfield", "state": "XX", "postalCode": "00000" }],
+  "maritalStatus": { "text": "Married" },
+  "communication": [{ "language": { "text": "English" }, "preferred": true }],
+  "generalPractitioner": [{ "display": "Elena Ruiz, MD - Riverside Internal Medicine Associates" }],
+  "contact": [{ "relationship": [{ "text": "Spouse / Healthcare proxy" }], "name": { "text": "Linda Vance" } }],
+  "extension": [
+    { "url": "insurance", "valueString": "Medicare A/B + supplemental Plan G" },
+    { "url": "codeStatus", "valueString": "Full code (discussed 2026-06-10)" },
+    { "url": "occupation", "valueString": "Retired machinist" }
+  ]
+}

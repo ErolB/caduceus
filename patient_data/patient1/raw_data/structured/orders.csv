@@ -1,0 +1,15 @@
+order_id,date_ordered,order,ordering_provider,priority,status,date_completed,result_link,comment
+O01,2025-11-18,US abdomen limited (liver),Elena Ruiz MD,routine,completed,2025-11-25,DOC-003,
+O02,2026-05-12,US abdomen limited (liver),Elena Ruiz MD,routine,completed,2026-05-12,DOC-004,
+O03,2026-05-19,MRI abdomen with/without contrast (liver protocol),Elena Ruiz MD,urgent,completed,2026-05-28,DOC-006,
+O04,2026-05-19,Referral - Hepatology,Elena Ruiz MD,urgent,completed,2026-06-10,DOC-008,
+O05,2026-05-28,CT chest with contrast,Elena Ruiz MD,urgent,completed,2026-06-04,DOC-007,
+O06,2026-06-10,Hepatitis B vaccine (Heplisav-B) series,Tomas Lindqvist MD,routine,not_done,,,No administration recorded
+O07,2026-06-10,EGD (variceal surveillance),Tomas Lindqvist MD,routine,scheduled,,,Scheduled 2027-01-15
+O08,2026-06-17,Referral - Liver transplant evaluation,Tomas Lindqvist MD,routine,pending,,,Awaiting insurance authorization (last update 2026-07-02)
+O09,2026-06-17,IR microwave ablation segments VI and VIII,Karen Mendez MD,urgent,completed,2026-07-08,DOC-010,
+O10,2026-07-09,MRI liver 4-6 weeks post-ablation,Karen Mendez MD,routine,completed,2026-08-12,DOC-013,
+O11,2026-07-09,MRI liver 3 months after first post-ablation MRI,Karen Mendez MD,routine,completed,2026-11-12,DOC-017,
+O12,2026-06-04,CT chest follow-up for 4 mm nodule (12 months),,routine,not_ordered,,,Recommended in radiology report; no order placed
+O13,2026-10-14,BMP repeat in 1 week,Elena Ruiz MD,routine,not_done,,,Patient did not complete; next BMP 2026-11-12
+O14,2026-11-12,AFP every 3 months,Karen Mendez MD,routine,ordered,,,

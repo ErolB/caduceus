@@ -1,0 +1,10 @@
+med_id,drug,rxnorm_hint,dose,route,frequency,indication,start_date,stop_date,status_in_ehr,prescriber,source,comment
+M01,Tenofovir alafenamide (Vemlidy),tenofovir alafenamide 25 MG oral tablet,25 mg,PO,daily,Chronic hepatitis B,2024-03-01,,active,Elena Ruiz MD,practice EHR,Last pharmacy fill 2026-06-02 (see pharmacy_fills.csv)
+M02,Atorvastatin,atorvastatin 20 MG oral tablet,20 mg,PO,daily,Hyperlipidemia,2021-04-13,2026-09-15,held,Elena Ruiz MD,practice EHR,Held for elevated ALT
+M03,Omeprazole,omeprazole 20 MG oral capsule,20 mg,PO,daily,GERD,2015-01-01,,active,Elena Ruiz MD,practice EHR,
+M04,Cholecalciferol,vitamin D3 2000 UNT oral tablet,2000 IU,PO,daily,Vitamin D deficiency,2023-06-20,,active,Elena Ruiz MD,practice EHR,OTC
+M05,Calcium carbonate,calcium carbonate 600 MG oral tablet,600 mg,PO,BID,Osteopenia,2023-06-20,,active,Elena Ruiz MD,practice EHR,OTC
+M06,Prednisone,prednisone 5 MG oral tablet,20 mg x7d then 15 mg x7d then 10 mg daily,PO,daily,Rheumatoid arthritis,2026-08-19,,active,Priya Shah MD,rheumatology EHR (outside),Currently 10 mg daily
+M07,Methotrexate,methotrexate 2.5 MG oral tablet,15 mg (6 tabs),PO,once weekly (Mondays),Rheumatoid arthritis,2026-09-01,,active,Priya Shah MD,rheumatology EHR (outside),Not on PCP med list as of 2026-09-15
+M08,Folic acid,folic acid 1 MG oral tablet,1 mg,PO,daily,MTX supplementation,2026-09-01,,active,Priya Shah MD,rheumatology EHR (outside),
+M09,Acetaminophen,acetaminophen 500 MG oral tablet,500-1000 mg,PO,q8h PRN (max 3 g/day),Joint pain,2026-08-04,,active,Elena Ruiz MD,practice EHR,

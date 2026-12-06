@@ -1,0 +1,13 @@
+problem_id,description,icd10,onset_date,status,resolved_date,noted_by,comment
+P01,Chronic viral hepatitis B without delta agent (HBeAg-negative),B18.1,2009-05-12,active,,Elena Ruiz MD,Genotype C; on TAF since 2024-03 (per list)
+P02,Metabolic dysfunction-associated steatotic liver disease,K76.0,2024-02-06,active,,Tomas Lindqvist MD,CAP 285 dB/m
+P03,Family history of malignant neoplasm of liver (mother),Z80.0,2019-04-10,active,,Elena Ruiz MD,Mother died of HCC age 60
+P04,Osteopenia,M85.80,2023-06-20,active,,Elena Ruiz MD,L-spine T-score -1.9
+P05,Vitamin D deficiency,E55.9,2023-06-20,active,,Elena Ruiz MD,
+P06,Prediabetes,R73.03,2019-04-10,active,,Elena Ruiz MD,
+P07,Hyperlipidemia,E78.5,2021-04-13,active,,Elena Ruiz MD,
+P08,Gastroesophageal reflux disease,K21.9,2015-01-01,active,,Elena Ruiz MD,
+P09,Postmenopausal,Z78.0,2022-06-01,active,,Elena Ruiz MD,
+P10,Rheumatoid arthritis seropositive multiple sites,M05.79,2026-08-18,active,,Priya Shah MD,RF+ anti-CCP+
+P11,Liver lesion (1.2 cm seg VII) - likely hemangioma,K76.89,2026-05-19,active,,Elena Ruiz MD,MRI recommended by radiology
+P12,Elevated transaminases,R74.01,2026-09-15,active,,Elena Ruiz MD,Attributed to MASLD/statin vs MTX

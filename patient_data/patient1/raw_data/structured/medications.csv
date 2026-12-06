@@ -1,0 +1,12 @@
+med_id,drug,rxnorm_hint,dose,route,frequency,indication,start_date,stop_date,status,prescriber,source,stop_reason
+M01,Sofosbuvir/velpatasvir,sofosbuvir 400 MG / velpatasvir 100 MG,1 tab,PO,daily,Chronic hepatitis C,2019-02-04,2019-04-29,completed,Outside hepatology,outside record,Completed 12-week course
+M02,Metformin,metformin 1000 MG oral tablet,1000 mg,PO,BID,Type 2 diabetes,2017-04-02,,active,Elena Ruiz MD,practice EHR,
+M03,Lisinopril,lisinopril 10 MG oral tablet,10 mg,PO,daily,Hypertension,2018-01-20,,active,Elena Ruiz MD,practice EHR,
+M04,Carvedilol,carvedilol 6.25 MG oral tablet,6.25 mg,PO,BID,Esophageal varices / hypertension,2020-09-20,,active,Outside GI,practice EHR,
+M05,Acetaminophen,acetaminophen 500 MG oral tablet,500-1000 mg,PO,q8h PRN (max 2 g/day),Pain,2021-05-18,,active,Elena Ruiz MD,practice EHR,
+M06,Atorvastatin,atorvastatin 20 MG oral tablet,20 mg,PO,daily,Hyperlipidemia,2021-06-01,,active,Elena Ruiz MD,practice EHR,
+M07,Empagliflozin,empagliflozin 10 MG oral tablet,10 mg,PO,daily,Type 2 diabetes,2023-11-14,,active,Elena Ruiz MD,practice EHR,
+M08,Oxycodone,oxycodone 5 MG oral tablet,5 mg,PO,q6h PRN pain (#10),Post-ablation pain,2026-07-09,2026-07-14,completed,Karen Mendez MD,hospital discharge,Short course
+M09,Ondansetron,ondansetron 4 MG ODT,4 mg,PO,q8h PRN nausea (#6),Post-procedure nausea,2026-07-09,2026-07-14,completed,Karen Mendez MD,hospital discharge,Short course
+M10,Ibuprofen,ibuprofen 600 MG oral tablet,600 mg,PO,TID PRN with food (#30),Low back strain,2026-09-22,2026-10-30,discontinued,Urgent care APP (outside),pharmacy claims feed,Patient stopped (GI upset) - per portal message 2026-11-03
+M11,Cyclobenzaprine,cyclobenzaprine 5 MG oral tablet,5 mg,PO,qHS PRN (#10),Low back strain,2026-09-22,2026-10-02,completed,Urgent care APP (outside),pharmacy claims feed,

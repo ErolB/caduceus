@@ -1,0 +1,20 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+NORTHFIELD HEALTH PLAN (fictional) - PHARMACY BENEFIT
+NOTICE OF PRIOR AUTHORIZATION DECISION
+
+Date: 07/08/2026
+Member: Linh T. Tran     Member ID: SYN-NHP-7741902
+Prescriber: Elena Ruiz, MD
+Drug requested: Vemlidy (tenofovir alafenamide) 25 mg tablet, #30 per 30 days
+
+DECISION: DENIED
+
+Reason: The requested drug is not on the plan formulary. The plan's formulary alternatives for chronic hepatitis B are:
+  - entecavir 0.5 mg tablet (Tier 1)
+  - tenofovir disoproxil fumarate 300 mg tablet (Tier 1)
+A non-formulary exception may be approved if the member has a documented contraindication to, or failure of, BOTH formulary alternatives. Documented osteopenia alone does not meet exception criteria when entecavir is available.
+
+To appeal, the prescriber may submit a letter of medical necessity within 60 days. Expedited (72-hour) review is available if a delay could seriously jeopardize the member's health.
+
+This letter was sent to the member and the prescriber's fax on file.
+Northfield Health Plan Pharmacy Services

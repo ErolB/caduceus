@@ -1,0 +1,25 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD OUTPATIENT IMAGING
+EXAM: US ABDOMEN LIMITED (RUQ / LIVER)        DATE: 11/25/2025
+PATIENT: VANCE, HAROLD M.   MRN: SYN-0042187
+ORDERING: Elena Ruiz, MD
+INDICATION: Cirrhosis. HCC surveillance.
+
+COMPARISON: 05/27/2025.
+
+FINDINGS:
+Liver: Coarsened echotexture with nodular surface contour, consistent with cirrhosis. No focal hepatic lesion identified. Visualization limited by body habitus and patient's limited breath-hold; segments VI and VII partially obscured by bowel gas.
+Portal vein: Patent with hepatopetal flow, velocity 14 cm/s.
+Gallbladder: Normal. No stones.
+CBD: 4 mm.
+Spleen: 13.6 cm (enlarged).
+Ascites: None.
+
+US LI-RADS: US-1 (Negative). Visualization score: B (moderate limitations).
+
+IMPRESSION:
+1. Cirrhotic liver without focal lesion. US-1, visualization score B.
+2. Splenomegaly.
+3. Recommend return to routine surveillance ultrasound in 6 months.
+
+Electronically signed: R. Patel, MD (Radiology) 11/25/2025

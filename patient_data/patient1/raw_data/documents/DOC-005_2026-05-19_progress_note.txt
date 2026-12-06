@@ -1,0 +1,24 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - PROGRESS NOTE
+Patient: VANCE, HAROLD M.   MRN SYN-0042187   DOS: 05/19/2026
+Provider: Elena Ruiz, MD
+
+CC: Discuss ultrasound results.
+
+S: 68M w/ compensated cirrhosis (post-HCV SVR, prior EtOH) here to review surveillance US which showed new 2.6 cm seg VI lesion; AFP 38.2 (was 11.4 in 11/2025, 6.9 in 5/2025). Pt anxious, wife Linda present. Denies abd pain, early satiety, wt loss (down ~1.7 kg since Nov, intentional per pt), jaundice, melena, confusion. Mild fatigue x 2 months.
+
+O: BP 134/80 HR 70 Wt 97.2 kg.
+Anicteric. Abd soft, NT, no palpable mass, no ascites. No asterixis.
+
+A/P:
+1. Liver lesion seg VI with rising AFP in cirrhotic liver - concerning for HCC.
+   - Multiphasic MRI liver w/ & w/o contrast - urgent. Cr 0.9, OK for gadolinium.
+   - Urgent referral to hepatology (Dr. Lindqvist).
+   - Discussed that in cirrhosis, HCC can often be diagnosed by imaging alone without biopsy.
+   - If HCC confirmed, will need staging CT chest.
+2. Cirrhosis CP A5 / MELD 9. Continue carvedilol. EGD overdue (last 9/2020) - will defer to hepatology.
+3. T2DM - A1c 7.5. No changes today given stressors.
+4. HTN - controlled.
+
+Spent 40 min, >50% counseling.
+E. Ruiz MD

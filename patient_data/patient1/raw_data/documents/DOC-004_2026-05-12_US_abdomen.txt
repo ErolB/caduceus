@@ -1,0 +1,24 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD OUTPATIENT IMAGING
+EXAM: US ABDOMEN LIMITED (RUQ / LIVER)        DATE: 05/12/2026
+PATIENT: VANCE, HAROLD M.   MRN: SYN-0042187
+ORDERING: Elena Ruiz, MD
+INDICATION: Cirrhosis. HCC surveillance. AFP previously elevated.
+
+COMPARISON: 11/25/2025.
+
+FINDINGS:
+Liver: Cirrhotic morphology. NEW 2.6 x 2.3 x 2.4 cm hypoechoic solid lesion in the right lobe, segment VI, with subtle peripheral halo. Internal vascularity present on color Doppler. No other discrete lesion seen; dome (segments VII/VIII) incompletely evaluated.
+Portal vein: Patent, hepatopetal flow.
+Gallbladder: Normal.
+Spleen: 13.9 cm.
+Ascites: None.
+
+US LI-RADS: US-3 (Positive). Visualization score: B.
+
+IMPRESSION:
+1. New 2.6 cm solid hypoechoic lesion in hepatic segment VI. US-3 (positive): recommend multiphasic contrast-enhanced CT or MRI.
+2. Splenomegaly, stable.
+
+Findings communicated to Dr. Ruiz's office by phone 05/12/2026 15:40.
+Electronically signed: R. Patel, MD (Radiology) 05/12/2026

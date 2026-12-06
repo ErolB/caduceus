@@ -1,0 +1,35 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+PATIENT PORTAL MESSAGE LOG - TRAN, LINH T. (MRN SYN-0058314)
+
+------------------------------------------------------------
+07/14/2026 12:31  FROM: Patient   TO: Dr. Ruiz
+Subject: Hep B medicine
+The pharmacy says my new insurance won't pay for Vemlidy without approval and it would cost $1,180 cash. I got a letter that said denied. I will wait for the insurance to sort it out. Is it OK to skip a few weeks? I have been feeling fine.
+
+07/15/2026 09:02  FROM: Front desk (T. Alvarez)   TO: Patient
+Hi Ms. Tran, we received the letter and will look into the prior authorization with your plan. We'll reach out when we hear back.
+[No further messages on this thread]
+
+------------------------------------------------------------
+08/01/2026 20:15  FROM: Patient   TO: Dr. Ruiz
+Subject: hands
+My fingers and wrists are swollen and stiff every morning for 2-3 hours, both hands. Hard to type at work. Can I be seen?
+
+08/02/2026 08:40  FROM: M. Greene, RN   TO: Patient
+Scheduled you with Dr. Ruiz Tuesday 8/4 at 10:20.
+
+------------------------------------------------------------
+09/02/2026 18:05  FROM: Patient   TO: Dr. Ruiz
+Subject: new meds from Dr. Shah
+FYI Dr. Shah started me on prednisone and now a weekly methotrexate. Hands much better already!
+
+09/03/2026 10:11  FROM: M. Greene, RN   TO: Patient
+Great news! We will update your list at your 9/15 visit.
+
+------------------------------------------------------------
+10/03/2026 07:22  FROM: Patient   TO: Dr. Ruiz
+Subject: tired
+Very tired this week, no appetite, and my urine is dark like tea. My husband thinks my eyes look a little yellow but I'm not sure. Should I still come Monday for the blood test?
+
+10/03/2026 11:48  FROM: M. Greene, RN   TO: Patient
+Yes, please keep your lab appointment Monday 10/6. Drink plenty of fluids. Dr. Ruiz will review the results.

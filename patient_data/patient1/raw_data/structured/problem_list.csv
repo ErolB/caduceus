@@ -1,0 +1,15 @@
+problem_id,description,icd10,onset_date,status,resolved_date,noted_by,comment
+P01,Hepatocellular carcinoma (multifocal; 2 lesions; AJCC T2N0M0 stage II; BCLC A),C22.0,2026-05-28,active,,Elena Ruiz MD,s/p microwave ablation 2026-07-08
+P02,Cirrhosis of liver compensated (Child-Pugh A),K74.69,2019-07-15,active,,Elena Ruiz MD,Due to HCV + prior alcohol use + metabolic risk
+P03,Chronic hepatitis C genotype 1a - treated SVR12,Z86.19,2016-03-10,resolved,2019-07-22,Elena Ruiz MD,Sofosbuvir/velpatasvir 2019
+P04,Esophageal varices secondary to cirrhosis without bleeding,I85.10,2020-09-14,active,,Elena Ruiz MD,Grade 1 on EGD 2020; on carvedilol
+P05,Thrombocytopenia,D69.6,2019-07-15,active,,Elena Ruiz MD,Portal hypertension/splenomegaly
+P06,Type 2 diabetes mellitus without complications,E11.9,2017-04-02,active,,Elena Ruiz MD,
+P07,Essential hypertension,I10,2018-01-20,active,,Elena Ruiz MD,
+P08,Hyperlipidemia,E78.5,2021-06-01,active,,Elena Ruiz MD,
+P09,Obesity BMI 30-31,E66.9,2021-05-18,active,,Elena Ruiz MD,
+P10,Alcohol use disorder moderate in sustained remission,F10.21,2015-08-01,active,,Elena Ruiz MD,Abstinent since 2015
+P11,Personal history of nicotine dependence,Z87.891,2010-01-01,active,,Elena Ruiz MD,20 pack-years; quit 2010
+P12,Solitary pulmonary nodule (4 mm RLL),R91.1,2026-06-04,active,,Tomas Lindqvist MD,Incidental on staging CT
+P13,Isolated hepatitis B core antibody positive,R76.8,2026-06-10,active,,Tomas Lindqvist MD,anti-HBs negative; HBV DNA undetectable
+P14,Strain of muscle of lower back,S39.012A,2026-09-22,active,,Outside urgent care,Entered from outside record

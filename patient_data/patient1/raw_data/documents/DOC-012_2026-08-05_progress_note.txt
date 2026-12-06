@@ -1,0 +1,23 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - PROGRESS NOTE
+Patient: VANCE, HAROLD M.   MRN SYN-0042187   DOS: 08/05/2026
+Provider: Elena Ruiz, MD
+
+CC: Hospital f/u after liver ablation.
+
+S: 68M s/p MWA of 2 HCC lesions (seg VI, VIII) 7/8/26, overnight stay, mild post-ablation syndrome. Now ~4 wks out. R shoulder/flank ache resolved by wk 2; used 6 of 10 oxy tabs, none since 7/15. Fatigue improving but "not back to normal." Appetite fair. Wt down 3 kg since June - pt says eating less. No fever, jaundice, confusion, melena, SOB. Has not heard from transplant center - wife called once, told "pending insurance."
+
+O: BP 122/74 HR 70 Wt 94.1 kg BMI 29.7
+Gen: tired-appearing but NAD. Anicteric. Lungs clear bilat incl R base. Abd soft, mild tenderness R flank healed puncture sites. No ascites. No asterixis.
+
+A/P:
+1. HCC s/p MWA - recovering appropriately. MRI scheduled 8/12. AFP with that draw.
+   - Will have office staff call transplant center re: referral status.
+2. Fatigue/wt loss - likely post-procedure + stress; monitor. Encouraged protein intake (1.2-1.5 g/kg/day in cirrhosis), late-evening snack.
+3. Cirrhosis CP A - stable. EGD sched Jan 2027.
+4. T2DM - BG 120-150 at home. Continue metformin, empagliflozin.
+5. HTN - BP lower w/ wt loss; continue current regimen, watch for orthostasis.
+6. HM - flu shot in fall.
+
+RTC 2 mo.
+E. Ruiz MD

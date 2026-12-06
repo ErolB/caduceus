@@ -1,0 +1,13 @@
+order_id,date_ordered,order,ordering_provider,priority,status,date_completed,result_link,comment
+O01,2023-10-17,Referral - Hepatology,Elena Ruiz MD,routine,completed,2024-01-23,DOC-003,
+O02,2024-01-23,FibroScan,Tomas Lindqvist MD,routine,completed,2024-02-06,DOC-004,
+O03,2024-01-23,Hepatitis D (delta) antibody,Tomas Lindqvist MD,routine,not_done,,,Listed in consult plan; never resulted
+O04,2024-01-23,HIV 1/2 Ag/Ab screen,Tomas Lindqvist MD,routine,not_done,,,Listed in consult plan; never resulted
+O05,2024-01-23,US liver + AFP every 6 months,Tomas Lindqvist MD,routine,partial,,,Only one US on file (2026-05-19)
+O06,2026-05-19,MRI liver multiphasic (per radiology recommendation),,routine,not_ordered,,,Recommended in DOC-008; no order placed
+O07,2026-07-08,Prior authorization - tenofovir alafenamide,Elena Ruiz MD,urgent,denied,2026-07-08,DOC-009,No appeal or alternative documented
+O08,2026-08-04,Referral - Rheumatology,Elena Ruiz MD,urgent,completed,2026-08-18,DOC-012,
+O09,2026-09-15,Hepatic function panel repeat 3 weeks,Elena Ruiz MD,routine,completed,2026-10-06,,
+O10,2026-10-06,HBV DNA quantitative,Elena Ruiz MD,routine,resulted_unacknowledged,2026-10-12,,4200000 IU/mL
+O11,2026-10-07,Referral - Hepatology,Elena Ruiz MD,routine,scheduled,,,Appointment 2026-12-18
+O12,2023-06-20,DEXA repeat in 2 years,Elena Ruiz MD,routine,not_done,,,Due 2025-06

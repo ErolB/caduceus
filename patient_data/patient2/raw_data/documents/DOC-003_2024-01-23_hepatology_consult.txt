@@ -1,0 +1,35 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+REGIONAL LIVER CENTER - HEPATOLOGY CONSULTATION
+Patient: Linh T. Tran   MRN SYN-0058314   DOB 08/22/1974
+Date: 01/23/2024
+Consultant: Tomas Lindqvist, MD
+Referring: Elena Ruiz, MD
+
+Dear Dr. Ruiz,
+Thank you for referring Ms. Tran, a 49-year-old woman born in Vietnam with chronic hepatitis B, for treatment evaluation.
+
+HISTORY: HBsAg+ since at least 2009, HBeAg-negative, anti-HBe positive. HBV DNA 2,900-9,400 IU/mL with normal ALT 2019-2022. Since 2023: ALT 52 -> 68 U/L and HBV DNA 28,000 -> 46,000 IU/mL. No alcohol, no hepatotoxic meds or supplements. Mother died of HCC at 60. Her brother has an unspecified liver disease.
+PMH: osteopenia (L-spine T -1.9, 6/2023), vitamin D deficiency, prediabetes, hyperlipidemia (atorvastatin), GERD.
+
+EXAM: BMI 25.8. Anicteric. No spider angiomata, no palpable spleen, no ascites.
+
+DATA: Plt 212, Alb 4.2, INR 1.0, Tbili 0.7. HBsAg quant 3,800 IU/mL. Genotype C (sent today).
+APRI 0.55; FIB-4 1.23 (low-indeterminate).
+
+ASSESSMENT:
+HBeAg-negative chronic hepatitis B (immune-active phase). ALT >2x ULN, HBV DNA >2,000 IU/mL. Treatment is indicated. Genotype C and a family history of HCC put her at higher long-term HCC risk.
+
+RECOMMENDATIONS:
+1. Start tenofovir alafenamide (TAF) 25 mg daily. TAF is preferred over TDF because of osteopenia. Entecavir is a reasonable alternative. Will start after FibroScan on 2/6.
+2. Treatment is indefinite (HBeAg-negative disease). IMPORTANT: do not stop or interrupt. Stopping can cause a severe hepatitis flare, including liver failure.
+3. Monitoring: ALT + HBV DNA at 3 months, then every 6 months. Annual creatinine, phosphorus, urinalysis.
+4. HCC surveillance: liver ultrasound +/- AFP every 6 months, starting now. Indicated because of the family history of HCC (and age >50 in an Asian woman by 2024).
+5. Additional labs: hepatitis D (delta) antibody and HIV screen. Please add these to her next blood draw.
+6. Hep A vaccine series (non-immune).
+7. Before any future immunosuppressive therapy (chemotherapy, rituximab, high-dose steroids, DMARDs/biologics), she must stay on antiviral therapy, and the prescriber should coordinate with hepatology.
+8. Screen household and sexual contacts: husband.
+
+I'm happy to co-manage. Dr. Ruiz can follow her on therapy with e-consult as needed.
+
+Sincerely,
+Tomas Lindqvist, MD - Hepatology

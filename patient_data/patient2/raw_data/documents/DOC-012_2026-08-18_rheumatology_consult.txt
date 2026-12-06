@@ -1,0 +1,32 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD ARTHRITIS CLINIC - RHEUMATOLOGY NEW PATIENT CONSULTATION
+Patient: Linh T. Tran   DOB 08/22/1974
+Date: 08/18/2026
+Rheumatologist: Priya Shah, MD
+Referring: Elena Ruiz, MD
+
+HPI: 52F with ~2 months of symmetric small-joint polyarthritis (MCPs, PIPs, wrists), AM stiffness 2-3 h, fatigue. RF 88, anti-CCP 210 (high positive), CRP 2.4, ESR 46.
+
+PMH (per referral records): Chronic hepatitis B - on tenofovir, HBV DNA undetectable, LFTs normal (3/2026). MASLD. Osteopenia. HLD. GERD.
+MEDS (per referral med list): tenofovir alafenamide 25 mg daily, atorvastatin 20 mg, omeprazole 20 mg, vitamin D3, calcium.
+ALLERGIES: PCN.
+
+EXAM: Synovitis of bilateral MCP 2-4, PIP 2-3, both wrists. 28-joint count: tender 10, swollen 8. Patient global 7/10.
+DAS28-CRP: 5.6 (high disease activity).
+Hand X-rays: periarticular osteopenia; no erosions.
+
+ASSESSMENT: Seropositive rheumatoid arthritis, early, high disease activity.
+
+PLAN:
+1. Prednisone bridge: 20 mg daily x 7 d, 15 mg x 7 d, then 10 mg daily until reassessment.
+2. Methotrexate 15 mg PO weekly starting 9/1, folic acid 1 mg daily. Titrate to 20 mg in 4-6 weeks if tolerated.
+   - HBV: on tenofovir with suppressed viral load per records -> acceptable to proceed with MTX with close LFT monitoring. Consider hepatology input if LFTs rise.
+   - CBC/CMP every 4 weeks x 3 months.
+   - Alcohol avoidance counseled.
+3. Bone protection on steroids: continue Ca/Vit D; DEXA - defer to PCP.
+4. Vaccines before further immunosuppression (Shingrix, PCV20) - per PCP.
+5. If inadequate response at 3 months, consider adding hydroxychloroquine/sulfasalazine (sulfa allergy? no - PCN only) or a biologic. If biologic/rituximab considered, will coordinate with hepatology.
+
+RTC 6 weeks.
+Priya Shah, MD
+cc: Elena Ruiz, MD

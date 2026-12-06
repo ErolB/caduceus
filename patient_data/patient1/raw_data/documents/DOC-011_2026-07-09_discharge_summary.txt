@@ -1,0 +1,32 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD GENERAL HOSPITAL - DISCHARGE SUMMARY
+Patient: VANCE, HAROLD M.   MRN SYN-0042187   DOB 03/14/1958
+Admit: 07/08/2026   Discharge: 07/09/2026   Service: Interventional Radiology (observation)
+Attending: Karen Mendez, MD
+
+ADMISSION DIAGNOSIS: Hepatocellular carcinoma, scheduled microwave ablation.
+DISCHARGE DIAGNOSES:
+1. HCC (seg VI, seg VIII) s/p percutaneous MWA 7/8/2026
+2. Post-ablation syndrome (mild): low-grade fever, RUQ pain
+3. Compensated cirrhosis, Child-Pugh A
+4. T2DM, HTN
+
+HOSPITAL COURSE:
+Underwent uncomplicated MWA of two lesions under general anesthesia (see procedure note). Overnight: Tmax 38.1 C, RUQ/right shoulder pain 6/10, improved with IV hydromorphone x1, then oral oxycodone. Mild nausea treated with ondansetron. Glucose 160-210 on sliding-scale insulin; metformin and empagliflozin held. AM labs: AST 188, ALT 162 (expected post-ablation transaminase rise), Tbili 1.6, INR 1.3, Plt 89, Hgb 12.2, WBC 9.8, Cr 0.9. CXR: small right pleural effusion, no pneumothorax. Tolerating diet, ambulating, pain 3/10 on PO meds.
+
+DISCHARGE MEDICATIONS:
+- RESUME: metformin 1000 mg BID, empagliflozin 10 mg daily (resume 7/10), lisinopril 10 mg daily, carvedilol 6.25 mg BID, atorvastatin 20 mg daily
+- NEW: oxycodone 5 mg q6h PRN severe pain, #10, no refills
+- NEW: ondansetron 4 mg ODT q8h PRN nausea, #6
+- Acetaminophen 500-1000 mg q8h PRN (max 2 g/day)
+- Do NOT take ibuprofen, naproxen, or other NSAIDs.
+
+FOLLOW-UP:
+- PCP Dr. Ruiz in 2-4 weeks
+- MRI liver (multiphasic) in 4-6 weeks - ordered
+- IR clinic after MRI
+- Transplant center to contact patient (referral placed 6/17)
+
+RETURN PRECAUTIONS: fever >38.5 C after 72 h, worsening abdominal pain, shortness of breath, yellowing of skin, black stools, vomiting blood, confusion.
+
+Electronically signed: K. Mendez, MD 07/09/2026

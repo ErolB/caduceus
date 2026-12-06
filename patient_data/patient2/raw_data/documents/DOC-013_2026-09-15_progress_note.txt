@@ -1,0 +1,24 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - PROGRESS NOTE
+Patient: TRAN, LINH T.   MRN SYN-0058314   DOS: 09/15/2026
+Provider: Elena Ruiz, MD
+
+S: 52F chronic HBV, new seropositive RA (Dr. Shah 8/18), MASLD. Joints much better on prednisone - "80% better." Some fatigue, mild nausea, appetite lower. No abd pain, jaundice, dark urine. Wt up 1.2 kg (steroids).
+
+MEDS: TAF 25 mg daily, atorvastatin 20, omeprazole, vit D, Ca, prednisone 10 mg daily (rheum). [methotrexate not yet added to list]
+
+O: BP 138/84 HR 78 Wt 61.6 kg. Anicteric. Abd soft, mild RUQ fullness, no tenderness. Joints: minimal synovitis.
+Labs today: ALT 142, AST 98, ALP 96, Tbili 0.9, Alb 4.1, INR 1.0, Plt 205, WBC 9.8 (on prednisone), A1c 6.6, AFP 4.8.
+
+A/P:
+1. Elevated transaminases (ALT 142, prior 26 on 8/4). DDx: MASLD (weight gain on steroids), statin, other meds. HBV suppressed on TAF.
+   - Hold atorvastatin.
+   - Repeat hepatic panel in 3 weeks.
+   - Avoid alcohol, acetaminophen max 2 g/day.
+2. RA - per rheum. Prednisone 10 mg.
+3. Steroid-induced hyperglycemia - A1c 6.6 (from 6.2). Monitor; diet.
+4. Chronic HBV - continue TAF.
+5. Osteopenia on steroids - order DEXA.
+
+RTC 6 wks.
+E. Ruiz MD

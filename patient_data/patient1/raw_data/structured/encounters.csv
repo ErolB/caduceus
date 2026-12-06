@@ -1,0 +1,20 @@
+encounter_id,date,type,setting,provider,specialty,reason,linked_documents
+ENC-001,2021-05-18,New patient visit,Office,Elena Ruiz MD,Internal Medicine,Establish care,DOC-001
+ENC-002,2023-11-14,Chronic care visit,Office,Elena Ruiz MD,Internal Medicine,DM/HTN follow-up; HCC surveillance labs,
+ENC-003,2024-05-21,Chronic care visit,Office,Elena Ruiz MD,Internal Medicine,DM/HTN follow-up; HCC surveillance labs,
+ENC-004,2024-11-19,Chronic care visit,Office,Elena Ruiz MD,Internal Medicine,DM/HTN follow-up; HCC surveillance labs,
+ENC-005,2025-05-20,Chronic care visit,Office,Elena Ruiz MD,Internal Medicine,DM/HTN follow-up; HCC surveillance labs,
+ENC-006,2025-11-18,Chronic care visit,Office,Elena Ruiz MD,Internal Medicine,DM/HTN follow-up; HCC surveillance labs,DOC-002
+ENC-007,2025-11-25,Imaging,Outpatient radiology,Radiology,Radiology,HCC surveillance ultrasound,DOC-003
+ENC-008,2026-05-12,Imaging,Outpatient radiology,Radiology,Radiology,HCC surveillance ultrasound,DOC-004
+ENC-009,2026-05-19,Problem visit,Office,Elena Ruiz MD,Internal Medicine,Abnormal ultrasound / elevated AFP,DOC-005
+ENC-010,2026-05-28,Imaging,Outpatient radiology,Radiology,Radiology,Multiphasic MRI liver,DOC-006
+ENC-011,2026-06-04,Imaging,Outpatient radiology,Radiology,Radiology,CT chest staging,DOC-007
+ENC-012,2026-06-10,Consult,Specialty clinic,Tomas Lindqvist MD,Hepatology,New HCC,DOC-008
+ENC-013,2026-06-17,Tumor board,Conference,Multidisciplinary,Oncology,Treatment planning,DOC-009
+ENC-014,2026-07-08,Procedure + observation,Hospital,Karen Mendez MD,Interventional Radiology,Microwave ablation,DOC-010;DOC-011
+ENC-015,2026-08-05,Follow-up visit,Office,Elena Ruiz MD,Internal Medicine,Post-ablation follow-up,DOC-012
+ENC-016,2026-08-12,Imaging,Outpatient radiology,Radiology,Radiology,Post-ablation MRI,DOC-013
+ENC-017,2026-09-22,Urgent care,Outside urgent care,Urgent care APP,Urgent Care,Low back pain,DOC-014
+ENC-018,2026-10-14,Chronic care visit,Office,Elena Ruiz MD,Internal Medicine,DM/HTN follow-up; labs,DOC-016
+ENC-019,2026-11-12,Imaging,Outpatient radiology,Radiology,Radiology,Surveillance MRI post-ablation,DOC-017

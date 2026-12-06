@@ -1,0 +1,67 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES
+NEW PATIENT HISTORY & PHYSICAL
+
+Patient: VANCE, HAROLD M.     MRN: SYN-0042187     DOB: 03/14/1958 (63 y)
+Date of service: 05/18/2021
+Provider: Elena Ruiz, MD
+
+CHIEF COMPLAINT: "Need a new primary doctor." Moved to the area; prior PCP retired.
+
+HPI:
+63 yo M with hx of chronic hep C s/p treatment, cirrhosis, T2DM, HTN presenting to establish care. HCV was found in 2016 when he tried to donate blood (GT1a, VL ~2.1M). Treated with sofosbuvir/velpatasvir x12 wks in 2019 at outside GI; reports "cure" letter in 7/2019. FibroScan at that time 14.8 kPa, told he has cirrhosis. EGD 9/2020 showed small varices; started on carvedilol by GI. No hx of variceal bleed, ascites, confusion, or jaundice. Last liver US ~10/2020 per pt, "normal." Wants surveillance continued here, does not want to keep driving to old GI.
+DM dx 2017 on metformin, home sugars 130s-150s. HTN on lisinopril. Feels well overall. Some bilateral knee aching, uses Tylenol.
+
+PMH:
+- Chronic HCV GT1a, SVR12 2019
+- Cirrhosis (F4 by elastography), compensated
+- Esophageal varices, small, nonbleeding (EGD 2020)
+- T2DM (2017)
+- HTN (2018)
+- Alcohol use disorder - in remission since 2015
+- OA knees
+
+PSH: R inguinal hernia repair 2004. Appendectomy age 19.
+
+MEDICATIONS:
+- Metformin 1000 mg BID
+- Lisinopril 10 mg daily
+- Carvedilol 6.25 mg BID
+- Acetaminophen PRN
+
+ALLERGIES: Sulfa (Bactrim) - rash.
+
+SOCIAL HX: Retired machinist. Married (wife Linda). Alcohol: drank 3-4 beers/day x ~25 yrs, quit 8/2015 "cold turkey" after HCV/liver talk, no relapse. Tobacco: 1 ppd x 20 yrs, quit 2010. No IVDU currently; remote IVDU in his early 20s (likely HCV source). Walks dog 20 min daily.
+
+FAMILY HX: Father - MI at 66, deceased. Mother - T2DM, breast CA, deceased at 81. Brother - HTN. No known liver cancer.
+
+ROS: Negative for weight loss, abd pain, melena, hematemesis, pruritus, edema. + knee pain. All other systems reviewed and negative.
+
+EXAM:
+BP 138/84  HR 72  RR 14  T 36.7  SpO2 97%  Wt 99.8 kg  BMI 31.5
+Gen: well-appearing, NAD
+HEENT: anicteric sclerae
+CV: RRR, no m/r/g
+Lungs: CTAB
+Abd: obese, soft, NT, no shifting dullness. Spleen tip palpable? - difficult due to habitus. Few spider angiomata upper chest.
+Ext: no edema. Mild crepitus bilat knees.
+Neuro: A&O x3, no asterixis.
+Skin: palmar erythema mild.
+
+LABS TODAY: AFP 5.1, AST 38, ALT 34, Tbili 0.9, Alb 3.9, INR 1.1, Plt 128, Cr 0.9, A1c 7.1, LDL 128. Hep A Ab reactive (immune).
+
+ASSESSMENT/PLAN:
+63M establishing care.
+1. Cirrhosis, compensated, post-HCV (SVR) + prior EtOH. Child-Pugh A5. MELD ~8.
+   - Remains at risk for HCC despite SVR -> HCC surveillance: liver US + AFP q6 months. Order US.
+   - Continue carvedilol for varices; needs repeat EGD per GI interval (2-3 yrs) - will refer when due.
+   - Hep A immune. Check hep B serologies at next visit. [note: not done until 2026]
+   - Avoid NSAIDs; acetaminophen OK up to 2 g/day.
+   - Continue alcohol abstinence - congratulated.
+2. T2DM - A1c 7.1. Continue metformin (Child A, OK). Annual eye/foot exam.
+3. HTN - slightly above goal; recheck next visit.
+4. HLD - LDL 128, ASCVD risk elevated. Start atorvastatin 20 mg (safe in compensated cirrhosis); will start after pt reviews.
+5. Health maintenance: colonoscopy 2018 per pt (normal) - obtain records. Shingrix discussed.
+
+RTC 3 months.
+Elena Ruiz, MD

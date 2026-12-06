@@ -1,0 +1,23 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD OUTPATIENT IMAGING
+EXAM: US ABDOMEN LIMITED (LIVER)        DATE: 05/19/2026
+PATIENT: TRAN, LINH T.   MRN: SYN-0058314
+ORDERING: Elena Ruiz, MD
+INDICATION: Chronic hepatitis B. HCC surveillance.
+
+COMPARISON: None available.
+
+FINDINGS:
+Liver: Normal size (15.2 cm). Mildly increased echogenicity, consistent with steatosis. Smooth surface contour. 1.2 x 1.0 cm well-circumscribed homogeneous hyperechoic lesion in segment VII without internal vascularity.
+Portal vein: Patent, hepatopetal.
+Gallbladder: Normal. CBD 3 mm.
+Spleen: 10.1 cm.
+No ascites.
+
+US LI-RADS: US-3 (observation >= 10 mm). Visualization score: A.
+
+IMPRESSION:
+1. 1.2 cm hyperechoic segment VII lesion, most likely a hemangioma. However, it measures >= 1 cm in a patient at high risk for HCC (chronic HBV) and has no prior imaging for comparison. Recommend multiphasic contrast-enhanced MRI for characterization.
+2. Hepatic steatosis.
+
+Electronically signed: R. Patel, MD 05/19/2026

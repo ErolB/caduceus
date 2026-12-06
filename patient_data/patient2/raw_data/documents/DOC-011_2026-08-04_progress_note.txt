@@ -1,0 +1,25 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - PROGRESS NOTE
+Patient: TRAN, LINH T.   MRN SYN-0058314   DOS: 08/04/2026
+Provider: Elena Ruiz, MD
+
+CC: Joint pain/swelling x 6 weeks.
+
+S: 51F w/ chronic HBV (on TAF per med list), MASLD, osteopenia. 6 wks of bilateral hand/wrist pain, swelling, AM stiffness ~2-3 h. MCPs and PIPs; L>R. Fatigue. No rash, no oral ulcers, no recent illness, no diarrhea, no eye symptoms. Using acetaminophen with modest relief.
+
+MEDS (from EHR list, not reconciled today due to time): TAF 25 mg daily, atorvastatin 20, omeprazole 20, vitamin D3, calcium.
+
+O: BP 132/82 HR 84 T 37.2 Wt 60.4 kg
+Bilateral MCP 2-3 and PIP 2-3 swelling and tenderness, both wrists boggy, warm. Squeeze test +. Knees/feet normal. Skin no rash.
+
+A/P:
+1. Symmetric small-joint inflammatory polyarthritis - suspect RA.
+   - RF, anti-CCP, CRP, ESR, TSH, CBC, CMP today.
+   - Urgent rheumatology referral.
+   - Acetaminophen up to 3 g/day. Avoid NSAIDs for now.
+   - Note for rheum: chronic HBV - any immunosuppression requires antiviral coverage.
+2. Chronic HBV - labs due 9/2026.
+
+E. Ruiz MD
+
+Addendum 08/05/2026: RF 88, anti-CCP 210, CRP 2.4, ESR 46 - seropositive RA likely. ALT 26. Referral sent.

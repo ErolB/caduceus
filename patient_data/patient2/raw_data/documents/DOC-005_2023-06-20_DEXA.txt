@@ -1,0 +1,16 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD OUTPATIENT IMAGING
+EXAM: DXA BONE DENSITOMETRY        DATE: 06/20/2023
+PATIENT: TRAN, LINH T.   MRN: SYN-0058314
+INDICATION: Early menopause (2022), low body mass history, Asian ethnicity.
+
+RESULTS:
+L1-L4 spine: BMD 0.862 g/cm2, T-score -1.9, Z-score -1.1
+Left femoral neck: BMD 0.701 g/cm2, T-score -1.6
+Left total hip: BMD 0.812 g/cm2, T-score -1.2
+
+FRAX (US, without BMD-adjusted TBS): 10-yr major osteoporotic fracture 6.2%; hip fracture 0.7%.
+
+IMPRESSION: Osteopenia (low bone mass). FRAX below treatment threshold. Recommend calcium/vitamin D, weight-bearing exercise, and repeat DXA in 2 years.
+
+Electronically signed: S. Kim, MD

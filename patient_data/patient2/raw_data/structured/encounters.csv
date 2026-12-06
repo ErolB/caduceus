@@ -1,0 +1,20 @@
+encounter_id,date,type,setting,provider,specialty,reason,linked_documents
+ENC-001,2019-04-10,New patient visit,Office,Elena Ruiz MD,Internal Medicine,Establish care,DOC-001
+ENC-002,2020-04-14,Annual visit,Office,Elena Ruiz MD,Internal Medicine,Physical; HBV labs,
+ENC-003,2021-04-13,Annual visit,Office,Elena Ruiz MD,Internal Medicine,Physical; HBV labs,
+ENC-004,2022-04-12,Annual visit,Office,Elena Ruiz MD,Internal Medicine,Physical; HBV labs,
+ENC-005,2023-04-18,Annual visit,Office,Elena Ruiz MD,Internal Medicine,Physical; HBV labs,
+ENC-006,2023-10-17,Follow-up visit,Office,Elena Ruiz MD,Internal Medicine,Rising ALT / HBV DNA,DOC-002
+ENC-007,2024-01-23,Consult,Specialty clinic,Tomas Lindqvist MD,Hepatology,Chronic hepatitis B,DOC-003
+ENC-008,2024-02-06,Procedure,Specialty clinic,Hepatology,Hepatology,FibroScan,DOC-004
+ENC-009,2024-06-11,Lab visit,Office,Elena Ruiz MD,Internal Medicine,3-month on-treatment labs,
+ENC-010,2024-09-10,Follow-up visit,Office,Elena Ruiz MD,Internal Medicine,HBV on treatment,
+ENC-011,2025-03-11,Follow-up visit,Office,Elena Ruiz MD,Internal Medicine,HBV on treatment,
+ENC-012,2025-09-09,Follow-up visit,Office,Elena Ruiz MD,Internal Medicine,HBV on treatment,DOC-006
+ENC-013,2026-03-10,Follow-up visit,Office,Elena Ruiz MD,Internal Medicine,HBV on treatment; FibroScan,DOC-007
+ENC-014,2026-05-19,Imaging,Outpatient radiology,Radiology,Radiology,HCC surveillance US,DOC-008
+ENC-015,2023-06-20,Imaging,Outpatient radiology,Radiology,Radiology,DEXA,DOC-005
+ENC-016,2026-08-04,Problem visit,Office,Elena Ruiz MD,Internal Medicine,Joint pain and swelling,DOC-011
+ENC-017,2026-08-18,Consult,Outside specialty clinic,Priya Shah MD,Rheumatology,Inflammatory arthritis,DOC-012
+ENC-018,2026-09-15,Follow-up visit,Office,Elena Ruiz MD,Internal Medicine,Follow-up; elevated LFTs,DOC-013
+ENC-019,2026-10-06,Lab visit + result note,Office,Elena Ruiz MD,Internal Medicine,Repeat LFTs,DOC-014

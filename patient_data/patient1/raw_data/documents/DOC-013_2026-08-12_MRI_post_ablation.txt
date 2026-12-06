@@ -1,0 +1,24 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD OUTPATIENT IMAGING
+EXAM: MRI ABDOMEN WITHOUT AND WITH IV CONTRAST (LIVER PROTOCOL)     DATE: 08/12/2026
+PATIENT: VANCE, HAROLD M.   MRN: SYN-0042187
+ORDERING: Karen Mendez, MD
+INDICATION: HCC s/p microwave ablation 07/08/2026 (seg VI, seg VIII). Assess treatment response.
+
+COMPARISON: MRI 05/28/2026; post-ablation CT 07/08/2026.
+
+FINDINGS:
+Segment VI ablation zone: 4.4 x 3.9 cm, T1 hyperintense, no internal or nodular marginal enhancement. Thin smooth peripheral rim enhancement consistent with expected post-treatment change. LR-TR Nonviable.
+
+Segment VIII ablation zone: 3.2 x 2.9 cm. No nodular arterial enhancement or washout. Mild thin rim enhancement along the posterior-superior margin adjacent to the right hepatic vein, smooth, favored post-ablation hyperemia. LR-TR Nonviable; attention on follow-up given narrow procedural margin.
+
+No new hepatic observations. Portal and hepatic veins patent. Spleen 14.0 cm. Trace residual right pleural effusion (decreased). No ascites.
+
+IMPRESSION:
+1. Both ablation zones LR-TR Nonviable. No evidence of residual tumor.
+2. No new hepatic lesions.
+3. Recommend multiphasic MRI in 3 months.
+
+Electronically signed: J. Okonkwo, MD 08/12/2026
+
+Addendum - Lab (same day): AFP 9.6 ng/mL (down from 41.7).

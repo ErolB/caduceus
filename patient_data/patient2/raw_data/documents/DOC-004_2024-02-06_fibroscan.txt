@@ -1,0 +1,14 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+REGIONAL LIVER CENTER - TRANSIENT ELASTOGRAPHY (FIBROSCAN) REPORT
+Patient: Linh T. Tran   MRN SYN-0058314   Date: 02/06/2024
+Probe: M   Valid measurements: 10/10   Fasting: yes
+
+Liver stiffness (median): 9.6 kPa   IQR/median: 14%
+Controlled attenuation parameter (CAP): 285 dB/m
+
+INTERPRETATION:
+- Liver stiffness 9.6 kPa in chronic hepatitis B with ALT ~2-3x ULN. Consistent with significant fibrosis (F2-F3). Inflammation may overestimate stiffness. Not in the cirrhosis range (>12 kPa).
+- CAP 285 dB/m: moderate hepatic steatosis (S2).
+
+Recommend repeat elastography after 1-2 years of viral suppression.
+Performed by: A. Brooks, RN. Interpreted by: T. Lindqvist, MD

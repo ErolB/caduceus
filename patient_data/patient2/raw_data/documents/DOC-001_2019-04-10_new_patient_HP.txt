@@ -1,0 +1,42 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES
+NEW PATIENT HISTORY & PHYSICAL
+
+Patient: TRAN, LINH T.     MRN: SYN-0058314     DOB: 08/22/1974 (44 y)
+Date of service: 04/10/2019
+Provider: Elena Ruiz, MD
+
+CC: Establish care; "I have hepatitis B."
+
+HPI:
+44 yo F born in Vietnam (immigrated 1998) here to establish care. Found to be HBsAg+ during prenatal screening 5/2009; son received HBIG + vaccine at birth and was later confirmed immune. Previously followed by an outside PCP with yearly labs, told she is a "healthy carrier" and does not need medicine. Never on antiviral therapy. No hx jaundice, abd swelling, GI bleed. No EtOH (social only, <1 drink/month). No IVDU, no tattoos. Mild heartburn controlled on omeprazole.
+
+PMH: Chronic HBV (HBeAg neg per old records). GERD. G2P1 (1 SAB).
+PSH: C-section 2009.
+MEDS: Omeprazole 20 mg daily.
+ALLERGIES: Penicillin - hives.
+
+FAMILY HX: Mother - hepatitis B, died of liver cancer at age 60 (in Vietnam). Father - HTN, stroke at 72. Older brother - "liver problem," status unknown, lives in Vietnam. Son (9 y/o) - vaccinated, immune.
+
+SOCIAL HX: Married (husband Minh). Works as a dental office manager. Never smoker. Rare alcohol. Walks 3x/week.
+
+ROS: Negative except heartburn.
+
+EXAM: BP 124/78, HR 72, Wt 63.1 kg, BMI 26.3
+Anicteric. No stigmata of chronic liver disease. Abd soft, NT, no HSM. No edema.
+
+LABS (today): ALT 28, AST 24, Plt 238, Alb 4.4, INR 1.0. HBsAg+, HBeAg-, anti-HBe+, HBV DNA 2,900 IU/mL. HCV Ab neg. HAV IgG negative. A1c 5.8.
+
+ASSESSMENT/PLAN:
+1. Chronic hepatitis B, HBeAg-negative chronic infection (inactive carrier phase): DNA <2,000-20,000, ALT normal.
+   - No treatment indicated currently. Monitor ALT + HBV DNA every 6-12 months.
+   - Strong FHx of HCC (mother). Will consider liver US for HCC screening. [no order placed]
+   - Hep A non-immune -> recommend HAV vaccine (pt will think about it).
+   - Household contacts: son immune. Husband - pt unsure if he was ever tested. Advised he get HBsAg/anti-HBs testing and vaccination if negative.
+   - Avoid alcohol, avoid OTC supplements.
+2. Prediabetes - lifestyle counseling.
+3. GERD - continue omeprazole.
+4. HM - Pap/HPV and mammogram per guidelines; Tdap due.
+
+RTC 1 yr or sooner.
+Elena Ruiz, MD

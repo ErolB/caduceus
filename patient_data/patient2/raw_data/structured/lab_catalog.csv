@@ -1,0 +1,16 @@
+column,test_name,loinc,units,reference_range
+ALT,Alanine aminotransferase,1742-6,U/L,7-35 (lab); AASLD HBV ULN female 25
+AST,Aspartate aminotransferase,1920-8,U/L,10-35
+ALP,Alkaline phosphatase,6768-6,U/L,44-147
+TBILI,Bilirubin total,1975-2,mg/dL,0.1-1.2
+ALB,Albumin,1751-7,g/dL,3.5-5.0
+INR,INR,6301-6,ratio,0.8-1.2
+PLT,Platelets,777-3,10^3/uL,150-400
+HGB,Hemoglobin,718-7,g/dL,12.0-15.5
+WBC,White blood cell count,6690-2,10^3/uL,4.0-11.0
+CR,Creatinine,2160-0,mg/dL,0.5-1.1
+EGFR,eGFR (CKD-EPI 2021),98979-8,mL/min/1.73m2,>=60
+PHOS,Phosphorus,2777-1,mg/dL,2.5-4.5
+HBV_DNA,Hepatitis B virus DNA quantitative,29615-2,IU/mL,Not detected (<10)
+AFP,Alpha-fetoprotein,1834-1,ng/mL,0.0-8.3
+A1C,Hemoglobin A1c,4548-4,%,<5.7

@@ -1,0 +1,41 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+REGIONAL LIVER CENTER - HEPATOLOGY CONSULTATION
+Patient: Harold M. Vance   MRN SYN-0042187   DOB 03/14/1958
+Date: 06/10/2026
+Consultant: Tomas Lindqvist, MD
+Referring: Elena Ruiz, MD (Riverside Internal Medicine)
+
+Dear Dr. Ruiz,
+Thank you for referring Mr. Vance, a 68-year-old man with compensated cirrhosis, for newly diagnosed hepatocellular carcinoma.
+
+HISTORY: Cirrhosis from chronic HCV GT1a (SVR12 after SOF/VEL in 2019) with contributions from prior alcohol use (abstinent since 2015) and metabolic risk factors (T2DM, obesity). Regular US/AFP surveillance since 2021. AFP rose from 6.9 (5/2025) to 11.4 (11/2025) to 38.2 (5/2026). US 5/12/26 showed a new seg VI lesion. MRI 5/28/26 showed two LR-5 observations (seg VI 2.8 cm, seg VIII 1.6 cm), no macrovascular invasion. CT chest 6/4/26: no metastases; 4 mm RLL nodule.
+No history of decompensation (no ascites, HE, variceal bleeding, or jaundice). ECOG 0; still walks his dog daily. Mild fatigue.
+
+MEDS: metformin 1000 BID, empagliflozin 10, lisinopril 10, carvedilol 6.25 BID, atorvastatin 20, acetaminophen PRN.
+ALLERGY: sulfa.
+
+EXAM: BP 128/76, HR 64, BMI 30.6. Anicteric, no asterixis, no ascites, spider angiomata on chest, splenic tip palpable.
+
+LABS (today): Tbili 1.1, Alb 3.6, INR 1.2, Plt 97, Cr 0.9, Na 137. AFP 41.7, AFP-L3 12.1%, DCP 64.
+HBsAg neg, anti-HBc POS, anti-HBs NEG (<5), HBV DNA not detected. HIV neg.
+
+SCORES: Child-Pugh A5. MELD(Na) 9. ALBI grade 2 (-2.22).
+
+STAGING:
+- AJCC 8th edition: T2 (multiple tumors, none > 5 cm) N0 M0 -> STAGE II
+- BCLC: stage A (Child-Pugh A, ECOG 0, <= 3 nodules each <= 3 cm)
+- Within Milan criteria.
+
+ASSESSMENT/RECOMMENDATIONS:
+1. HCC, BCLC A / AJCC stage II. Candidate for curative-intent therapy. Options: resection (limited by two-segment disease and clinically significant portal hypertension, platelets <100k), thermal ablation (both lesions <3 cm and technically accessible; seg VIII dome may need a specialized approach), or liver transplantation (within Milan). Will present at multidisciplinary tumor board on 6/17.
+   - Biopsy not needed (LR-5).
+   - Refer for liver transplant evaluation in parallel; ablation would serve as primary therapy or a bridge.
+2. Portal hypertension / varices: continue carvedilol 6.25 BID. EGD for variceal surveillance (last 2020). Ordered.
+3. Isolated anti-HBc positive, anti-HBs negative, HBV DNA undetectable: low reactivation risk currently. Recommend hepatitis B vaccination (Heplisav-B, 2 doses); this is important before transplant. Ordered today. Will need HBV DNA monitoring if immunosuppressed or started on systemic therapy.
+4. Medications: metformin acceptable in Child A, hold 48 h around iodinated contrast if renal function declines. STRICTLY AVOID NSAIDs (renal injury, GI bleeding with varices and thrombocytopenia). Acetaminophen <= 2 g/day is safe.
+5. Pulmonary nodule: radiology suggests 3-6 month follow-up given malignancy. Will reassess on subsequent imaging; please help track.
+6. Goals of care: patient wishes full treatment. Full code. Spouse Linda is healthcare proxy.
+
+Sincerely,
+Tomas Lindqvist, MD - Hepatology
+cc: Elena Ruiz, MD

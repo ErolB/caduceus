@@ -1,0 +1,20 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - PROGRESS NOTE
+Patient: TRAN, LINH T.   MRN SYN-0058314   DOS: 03/10/2026
+Provider: Elena Ruiz, MD
+
+S: 51F chronic HBV on TAF. Adherent, uses pill box. No complaints. Mentions her employer is "changing insurance companies this summer."
+
+O: BP 120/76 Wt 61.8 kg. Anicteric, abd benign.
+Labs: ALT 23, HBV DNA not detected, AFP 3.1, Cr 0.7, Phos 3.6.
+FibroScan in office today: 7.4 kPa (improved from 9.6), CAP 271.
+
+A/P:
+1. Chronic HBV - suppressed on TAF; fibrosis regressing. Continue TAF.
+   - Liver US for HCC surveillance - ordered (due).
+2. MASLD - CAP 271; continue wt/diet counseling.
+3. Osteopenia - DEXA next visit.
+4. HM - mammogram ordered.
+
+RTC 6 mo.
+E. Ruiz MD

@@ -1,0 +1,26 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+QUICKCARE URGENT CARE - VISIT NOTE (OUTSIDE RECORD - RECEIVED VIA FAX 10/20/2026)
+Patient: Harold Vance   DOB 03/14/1958
+Visit: 09/22/2026 18:12
+Provider: J. Torres, PA-C
+
+CC: Low back pain x 2 days
+
+HPI: 68 yo M c/o L-sided low back pain after lifting bags of mulch 2 days ago. Pain 7/10, worse w/ bending, no radiation to legs. No numbness/tingling, no bowel/bladder changes, no saddle anesthesia, no fever. Tried Tylenol, minimal relief.
+
+PMH (per pt): diabetes, BP, "liver problem - getting treated."
+Meds (per pt): metformin, BP pills, "a liver pill" (unclear), Tylenol.
+Allergies: Sulfa.
+
+Vitals: BP 146/88, HR 82, T 36.8, SpO2 98%.
+Exam: L paraspinal lumbar tenderness and spasm. No midline tenderness. SLR negative bilat. Strength 5/5 LE, reflexes 2+ symmetric. Gait antalgic.
+
+Assessment: Acute lumbar strain (S39.012A). No red flags.
+
+Plan:
+- Ibuprofen 600 mg PO TID with food PRN x 10 days, #30
+- Cyclobenzaprine 5 mg PO qHS PRN, #10. Counseled on drowsiness, no driving.
+- Heat, gentle stretching, activity as tolerated.
+- F/u PCP if not improved in 1-2 wks. ED if red-flag symptoms.
+
+J. Torres, PA-C

@@ -1,0 +1,9 @@
+date,vaccine,cvx,dose_number,lot,site,administered_by,status,comment
+2019-06-11,Tdap,115,1,SYN-T1932,L deltoid,Outside pharmacy,completed,
+2022-03-08,Zoster recombinant (Shingrix),187,1,SYN-Z2201,L deltoid,Riverside IM,completed,
+2022-06-14,Zoster recombinant (Shingrix),187,2,SYN-Z2244,L deltoid,Riverside IM,completed,
+2023-11-14,Pneumococcal conjugate PCV20,216,1,SYN-P2311,R deltoid,Riverside IM,completed,
+2025-10-07,Influenza 2025-26 high-dose,197,1,SYN-F2510,L deltoid,Outside pharmacy,completed,
+2025-10-07,COVID-19 2025-26,,1,SYN-C2510,R deltoid,Outside pharmacy,completed,
+2026-06-10,Hepatitis B (Heplisav-B),189,1,,,,not_done,Ordered by hepatology; never administered
+2026-10-14,Influenza 2026-27,,1,,,,not_done,Patient deferred (felt unwell); not readdressed

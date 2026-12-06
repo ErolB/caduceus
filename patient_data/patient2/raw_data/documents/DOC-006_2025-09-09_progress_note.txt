@@ -1,0 +1,20 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - PROGRESS NOTE
+Patient: TRAN, LINH T.   MRN SYN-0058314   DOS: 09/09/2025
+Provider: Elena Ruiz, MD
+
+S: 51F chronic HBV on TAF since 3/2024. Taking daily, no missed doses, no side effects. Feels well.
+
+O: BP 122/76 Wt 61.5 kg. Exam benign.
+Labs: ALT 22, HBV DNA not detected, Cr 0.7, Phos 3.6, AFP 2.9, LDL 94.
+
+A/P:
+1. Chronic HBV - complete virologic suppression on TAF, ALT normal. Continue TAF 25 mg daily indefinitely.
+   - HCC surveillance: pt reports US done "last year" at outside imaging - will obtain. [no outside report on file]
+   - Hep A vaccine dose #1 given today; dose #2 in 6 mo.
+2. Osteopenia - DEXA repeat due; pt prefers to wait until next year.
+3. HLD - at goal.
+4. Prediabetes - A1c 6.2. Lifestyle.
+
+RTC 6 mo.
+E. Ruiz MD

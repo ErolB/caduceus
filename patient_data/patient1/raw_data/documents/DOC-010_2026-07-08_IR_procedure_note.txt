@@ -1,0 +1,23 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+SPRINGFIELD GENERAL HOSPITAL - INTERVENTIONAL RADIOLOGY PROCEDURE NOTE
+Patient: VANCE, HAROLD M.   MRN SYN-0042187   Date: 07/08/2026
+Operator: Karen Mendez, MD    Anesthesia: General endotracheal (Dr. S. Liu)
+
+PROCEDURE: CT/US-guided percutaneous microwave ablation of two hepatic tumors (segment VI and segment VIII). Artificial right pleural effusion (hydrodissection) for dome access.
+
+INDICATION: Hepatocellular carcinoma, LR-5 x2 (seg VI 2.8 cm, seg VIII 1.6 cm), BCLC A, per tumor board 6/17/2026.
+
+PRE-PROCEDURE: INR 1.2, Plt 94K (same-day), Hgb 13.0. Metformin held morning of procedure. Informed consent obtained; risks including bleeding, infection/abscess, bile duct injury, pneumothorax, thermal injury to adjacent organs, incomplete ablation, and death discussed.
+
+TECHNIQUE:
+1. Segment VI: Under US guidance, a 14G microwave antenna was placed in the center of the lesion. Ablation 100 W x 6 min. Post-ablation contrast CT showed an ablation zone of 4.6 x 4.1 cm encompassing the tumor with >= 5 mm circumferential margin.
+2. Segment VIII: 250 mL of D5W instilled into the right pleural space via 18G needle to create an artificial effusion. Intercostal transpleural antenna placement under CT guidance. Ablation 100 W x 4.5 min. Ablation zone 3.4 x 3.0 cm, margin >= 5 mm except approximately 3-4 mm at the posterior-superior aspect abutting the right hepatic vein (heat-sink effect possible).
+3. Track ablation performed on withdrawal for both antennae. Pleural fluid aspirated (~220 mL).
+
+EBL: Minimal (<10 mL).
+COMPLICATIONS: None immediate. Small residual right pleural effusion. No pneumothorax on post-procedure CT. Small perihepatic hematoma? - no; trace perihepatic fluid only.
+
+IMPRESSION: Technically successful MWA of seg VI and seg VIII HCC. Seg VIII posterior-superior margin is narrower than ideal; attention on follow-up MRI.
+
+PLAN: Overnight observation. Labs in AM. Post-ablation MRI in 4-6 weeks.
+K. Mendez, MD

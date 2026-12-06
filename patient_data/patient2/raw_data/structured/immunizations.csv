@@ -1,0 +1,7 @@
+date,vaccine,cvx,dose_number,lot,site,administered_by,status,comment
+2020-10-06,Tdap,115,1,SYN-T2010,L deltoid,Riverside IM,completed,
+2025-09-09,Hepatitis A (adult),52,1,SYN-A2509,R deltoid,Riverside IM,completed,Dose 2 due 2026-03 or later
+2026-03-10,Hepatitis A (adult),52,2,,,,not_done,Not addressed at visit
+2025-10-14,Influenza 2025-26,,1,SYN-F2510,L deltoid,Outside pharmacy,completed,
+2026-08-18,Zoster recombinant (Shingrix),187,1,,,,not_done,Rheum: "vaccines per PCP" before immunosuppression; not given
+2026-08-18,Pneumococcal conjugate PCV20,216,1,,,,not_done,Indicated before immunosuppression; not given

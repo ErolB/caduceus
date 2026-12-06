@@ -1,0 +1,20 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - PROGRESS NOTE
+Patient: VANCE, HAROLD M.   MRN SYN-0042187   DOS: 11/18/2025
+Provider: Elena Ruiz, MD
+
+S: 67M here for 6-mo f/u of DM, HTN, cirrhosis. Doing well. No new complaints. No EtOH. Home BG 140s. Knees OK. Got flu + COVID shots at pharmacy last month.
+
+O: BP 136/82 HR 68 Wt 98.9 kg BMI 31.2
+Gen NAD. Anicteric. Abd soft, NT, no ascites. No edema. No asterixis.
+Labs (today): AFP 11.4 (H), AST 49, ALT 41, Tbili 1.1, Alb 3.6, INR 1.2, Plt 101, Cr 0.9, A1c 7.6, UACR 22, LDL 84.
+
+A/P:
+1. Cirrhosis, compensated (CP A5) - HCC surveillance due. US ordered (pt scheduling for next week). AFP 11.4, mildly above normal; prior 6.9. Likely nonspecific (inflammation?) - will recheck w/ next surveillance in 6 mo if US neg.
+2. T2DM - A1c up 7.2 -> 7.6. Continue metformin 1000 BID + empagliflozin 10. Discussed diet. Consider GLP-1 RA next visit if still >7.5.
+3. HTN - ok-ish, cont lisinopril 10 + carvedilol.
+4. HLD - LDL at goal on atorva 20.
+5. HM - due for EGD surveillance per GI - pt to call old GI. Eye exam overdue (last 2023).
+
+RTC 6 mo w/ labs + US.
+E. Ruiz MD

@@ -1,0 +1,17 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - RESULT NOTE / TELEPHONE ENCOUNTER
+Patient: TRAN, LINH T.   MRN SYN-0058314   Date: 10/07/2026 16:52
+Author: Elena Ruiz, MD
+
+Results reviewed (collected 10/06): ALT 288, AST 201, ALP 118, Tbili 1.3, Alb 3.9, INR 1.1, Plt 198. HBV DNA pending (send-out).
+
+ALT worse despite holding statin. ? methotrexate hepatotoxicity vs MASLD.
+- Called pt: tired, appetite down. "Feels ok otherwise." Did not report jaundice on call.
+- Message sent to Dr. Shah re: holding/reducing methotrexate.
+- Referral to hepatology (routine). First available 12/18/2026.
+- Repeat hepatic panel 2 weeks.
+- Continue TAF.
+
+E. Ruiz MD
+
+[System: HBV DNA quantitative (collected 10/06) resulted 10/12/2026 - 4,200,000 IU/mL (H). Status: Unread in provider inbox.]

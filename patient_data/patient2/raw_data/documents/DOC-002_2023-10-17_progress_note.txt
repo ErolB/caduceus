@@ -1,0 +1,20 @@
+*** SYNTHETIC TEST DOCUMENT - NOT A REAL PATIENT ***
+RIVERSIDE INTERNAL MEDICINE ASSOCIATES - PROGRESS NOTE
+Patient: TRAN, LINH T.   MRN SYN-0058314   DOS: 10/17/2023
+Provider: Elena Ruiz, MD
+
+S: 49F w/ chronic HBV (HBeAg-neg), osteopenia, prediabetes, here for 6-mo recheck after ALT 52 / DNA 28K in April. Feels fine. No EtOH. No new meds or supplements. No RUQ pain.
+
+O: BP 128/80 HR 70 Wt 62.4 kg. Anicteric. Abd benign, no HSM.
+Labs: ALT 68, AST 46, Plt 212, Alb 4.2, INR 1.0, HBV DNA 46,000 IU/mL, AFP 4.2.
+
+A/P:
+1. Chronic HBV - ALT now ~2.7x ULN (AASLD ULN 25 for women) with HBV DNA >20,000 on two checks 6 mo apart. Consistent with transition to HBeAg-negative chronic hepatitis. Treatment likely indicated.
+   - Refer hepatology for eval/elastography/treatment selection.
+   - Note osteopenia (DEXA 6/2023) - would favor TAF or entecavir over TDF.
+2. Osteopenia/Vit D deficiency - on D3 + calcium. Repeat DEXA 2025.
+3. Prediabetes - A1c 6.1.
+4. HLD - on atorvastatin 20 (LDL 162 -> pending).
+
+RTC after hepatology.
+E. Ruiz MD
