@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caduceus · {{ patient }}</title>
+<style>
+  :root {
+    --bg: #f4f6f8; --panel: #ffffff; --border: #dde2e8; --text: #1d2733;
+    --muted: #5f6b7a; --accent: #1f6f8b; --accent-soft: #e6f1f5; --danger: #b3261e;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--text); background: var(--bg);
+    display: flex; flex-direction: column;
+  }
+
+  /* ---------- loading screen ---------- */
+  #loading {
+    position: fixed; inset: 0; z-index: 10; background: var(--bg);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  }
+  #loading.hidden { display: none; }
+  .spinner {
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 4px solid var(--accent-soft); border-top-color: var(--accent);
+    animation: spin 0.9s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  #loading h2 { margin: 0; font-weight: 600; }
+  #loading p { margin: 0; color: var(--muted); }
+  #loading .error { color: var(--danger); max-width: 640px; text-align: center; white-space: pre-wrap; }
+
+  /* ---------- header + search ---------- */
+  header {
+    background: var(--panel); border-bottom: 1px solid var(--border);
+    padding: 14px 24px; display: flex; align-items: center; gap: 24px;
+  }
+  header h1 { margin: 0; font-size: 18px; white-space: nowrap; }
+  header h1 span { color: var(--muted); font-weight: 400; }
+  #search-form { flex: 1; display: flex; gap: 8px; }
+  #query {
+    flex: 1; padding: 10px 14px; font: inherit;
+    border: 1px solid var(--border); border-radius: 8px; background: var(--bg);
+  }
+  #query:focus { outline: 2px solid var(--accent); outline-offset: -1px; background: #fff; }
+  #search-form button {
+    padding: 10px 20px; font: inherit; font-weight: 600; cursor: pointer;
+    border: 0; border-radius: 8px; background: var(--accent); color: #fff;
+  }
+  #search-form button:disabled, #query:disabled { opacity: 0.55; cursor: not-allowed; }
+
+  /* ---------- two panels ---------- */
+  main {
+    flex: 1; min-height: 0; padding: 16px 24px 24px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  }
+  .panel {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+    display: flex; flex-direction: column; min-height: 0;
+  }
+  .panel h2 {
+    margin: 0; padding: 12px 18px; font-size: 14px; letter-spacing: 0.04em;
+    text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--border);
+    display: flex; justify-content: space-between;
+  }
+  .panel-body { flex: 1; overflow-y: auto; padding: 16px 18px; }
+  .placeholder { color: var(--muted); }
+  .error-msg { color: var(--danger); }
+
+  /* answer formatting */
+  #answer h3, #answer h4, #answer h5 { margin: 1em 0 0.4em; }
+  #answer p { margin: 0 0 0.8em; }
+  #answer ul, #answer ol { margin: 0 0 0.8em; padding-left: 1.4em; }
+  #answer code { background: var(--bg); padding: 1px 4px; border-radius: 4px; }
+  .question { font-weight: 600; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px dashed var(--border); }
+
+  /* document cards */
+  .doc { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 10px; }
+  .doc summary { padding: 10px 14px; cursor: pointer; list-style: none; }
+  .doc summary::-webkit-details-marker { display: none; }
+  .doc summary::before { content: "▸ "; color: var(--muted); }
+  .doc[open] summary::before { content: "▾ "; }
+  .doc .file { font-weight: 600; word-break: break-all; }
+  .badge {
+    display: inline-block; font-size: 12px; padding: 1px 8px; margin-left: 6px;
+    border-radius: 999px; background: var(--accent-soft); color: var(--accent);
+  }
+  .found-by { font-size: 13px; color: var(--muted); margin-top: 4px; padding-left: 1.1em; }
+  .doc pre {
+    margin: 0; padding: 12px 14px; border-top: 1px solid var(--border); background: var(--bg);
+    white-space: pre-wrap; word-break: break-word; font-size: 13px; max-height: 420px; overflow-y: auto;
+  }
+
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } header { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+
+<div id="loading">
+  <div class="spinner" id="spinner"></div>
+  <h2>Preparing the agent</h2>
+  <p>Loading and embedding records for <strong>{{ patient }}</strong>. This can take a minute.</p>
+  <p class="error" id="load-error" hidden></p>
+</div>
+
+<header>
+  <h1>Caduceus <span>· {{ patient }}</span></h1>
+  <form id="search-form" autocomplete="off">
+    <input id="query" type="text" placeholder="Ask a question about the patient…" required>
+    <button type="submit" id="submit">Ask</button>
+  </form>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Agent response</h2>
+    <div class="panel-body" id="answer">
+      <p class="placeholder">Ask a question to see the agent's answer here.</p>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>Documents used <span id="doc-count"></span></h2>
+    <div class="panel-body" id="documents">
+      <p class="placeholder">Documents the agent retrieved will appear here.</p>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+
+/* ---------- loading screen: poll until the agent is built ---------- */
+async function pollStatus() {
+  try {
+    const res = await fetch('/api/status');
+    const data = await res.json();
+    if (data.status === 'ready') { $('loading').classList.add('hidden'); $('query').focus(); return; }
+    if (data.status === 'error') {
+      $('spinner').hidden = true;
+      $('load-error').hidden = false;
+      $('load-error').textContent = 'The agent could not be built.\n' + data.error + '\nCheck the server log, then restart the app.';
+      return;
+    }
+  } catch (e) { /* server not reachable yet; keep polling */ }
+  setTimeout(pollStatus, 1000);
+}
+pollStatus();
+
+/* ---------- minimal, safe markdown rendering for the answer ---------- */
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function inline(s) {
+  return s
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+}
+function renderMarkdown(md) {
+  const lines = escapeHtml(md).split('\n');
+  let html = '', list = null, para = [];
+  const flushPara = () => { if (para.length) { html += '<p>' + inline(para.join(' ')) + '</p>'; para = []; } };
+  const closeList = () => { if (list) { html += `</${list}>`; list = null; } };
+  for (const line of lines) {
+    let m;
+    if ((m = line.match(/^(#{1,6})\s+(.*)$/))) {
+      flushPara(); closeList();
+      const level = Math.min(m[1].length + 2, 6);
+      html += `<h${level}>${inline(m[2])}</h${level}>`;
+    } else if ((m = line.match(/^\s*[-*]\s+(.*)$/)) || (m = line.match(/^\s*\d+[.)]\s+(.*)$/))) {
+      flushPara();
+      const type = /^\s*\d/.test(line) ? 'ol' : 'ul';
+      if (list !== type) { closeList(); html += `<${type}>`; list = type; }
+      html += '<li>' + inline(m[1]) + '</li>';
+    } else if (line.trim() === '') {
+      flushPara(); closeList();
+    } else {
+      closeList(); para.push(line.trim());
+    }
+  }
+  flushPara(); closeList();
+  return html;
+}
+
+/* ---------- documents panel ---------- */
+function renderDocuments(docs) {
+  const box = $('documents');
+  box.innerHTML = '';
+  $('doc-count').textContent = docs.length ? `(${docs.length})` : '';
+  if (!docs.length) {
+    box.innerHTML = '<p class="placeholder">The agent did not retrieve any documents for this question.</p>';
+    return;
+  }
+  for (const doc of docs) {
+    const details = document.createElement('details');
+    details.className = 'doc';
+    const summary = document.createElement('summary');
+
+    const file = document.createElement('span');
+    file.className = 'file';
+    file.textContent = doc.file;
+    summary.appendChild(file);
+
+    if (doc.data_type) {
+      const badge = document.createElement('span');
+      badge.className = 'badge';
+      badge.textContent = doc.data_type;
+      summary.appendChild(badge);
+    }
+
+    const foundBy = document.createElement('div');
+    foundBy.className = 'found-by';
+    foundBy.textContent = 'Found by ' + doc.found_by.map((h) => `${h.tool} for “${h.query}”`).join('; ');
+    summary.appendChild(foundBy);
+
+    const pre = document.createElement('pre');
+    pre.textContent = doc.text;
+
+    details.append(summary, pre);
+    box.appendChild(details);
+  }
+}
+
+/* ---------- search ---------- */
+$('search-form').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const question = $('query').value.trim();
+  if (!question) return;
+
+  $('query').disabled = $('submit').disabled = true;
+  $('submit').textContent = 'Thinking…';
+  $('answer').innerHTML = '';
+  const q = document.createElement('div');
+  q.className = 'question';
+  q.textContent = question;
+  $('answer').append(q);
+  const pending = document.createElement('p');
+  pending.className = 'placeholder';
+  pending.textContent = 'The agent is reviewing the records…';
+  $('answer').append(pending);
+  $('documents').innerHTML = '<p class="placeholder">Waiting for the agent…</p>';
+  $('doc-count').textContent = '';
+
+  try {
+    const res = await fetch('/api/query', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({query: question}),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
+    pending.remove();
+    const body = document.createElement('div');
+    body.innerHTML = renderMarkdown(data.answer || '(The agent returned no text.)');
+    $('answer').append(body);
+    renderDocuments(data.documents || []);
+  } catch (err) {
+    pending.className = 'error-msg';
+    pending.textContent = err.message;
+    $('documents').innerHTML = '';
+  } finally {
+    $('query').disabled = $('submit').disabled = false;
+    $('submit').textContent = 'Ask';
+    $('query').focus();
+  }
+});
+</script>
+</body>
+</html>

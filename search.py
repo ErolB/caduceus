@@ -9,8 +9,10 @@ class VectorIndex:
         self.embeddings = None
 
     def generate_embeddings(self, data, model='voyage-4'):
+        self.model = model
         self.docs = {item['_id']: item for item in data}
-        vectors = self.client.embed([d['text'] for d in self.docs.values()], model=model).embeddings
+        vectors = self.client.embed([d['text'] for d in self.docs.values()],
+                                    model=model, input_type='document').embeddings
         self.embeddings = {d['_id']: v for d, v in zip(self.docs.values(), vectors)}
 
     def check_vectors(self):
@@ -20,7 +22,9 @@ class VectorIndex:
         return self.embeddings
 
     def search(self, query, data_type='all', k=5):
-        query_vector = np.array(self.client.embed(query).embeddings[0])
+        # the query must be embedded with the same model as the documents
+        query_vector = np.array(self.client.embed([query], model=self.model,
+                                                  input_type='query').embeddings[0])
         distances = {}
         for id, e in self.embeddings.items():
             if data_type != 'all' and self.docs[id]['data_type'] != data_type:
@@ -40,7 +44,7 @@ class KeywordSearch:
         return [item for item in self.docs if query in item['text']]
 
 
-if __name__ in '__main__':
+if __name__ == '__main__':
     patient_data = utils.MongoDBInterface().retrieve_documents('patient1')
     vector_index = VectorIndex()
     vector_index.generate_embeddings(patient_data)
