@@ -45,7 +45,7 @@ class KeywordSearch:
 
 
 if __name__ == '__main__':
-    patient_data = utils.MongoDBInterface().retrieve_documents('patient1')
+    literature = utils.MongoDBInterface().retrieve_literature()
     vector_index = VectorIndex()
-    vector_index.generate_embeddings(patient_data)
-    print(vector_index.search('medical error',k=3, data_type='text'))
+    vector_index.generate_embeddings(literature)
+    print(vector_index.search('effective chemotherapy for stage II liver cancer',k=3))

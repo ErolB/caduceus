@@ -1,9 +1,11 @@
 import pandas as pd
 from pymongo import MongoClient
 from pymongo.operations import SearchIndexModel
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from anthropic import Anthropic
 import dotenv
 import os
+import pypdf
 
 dotenv.load_dotenv()
 
@@ -40,23 +42,25 @@ class PatientData:
         return self.structured_docs
 
 
-class LLMInterface:
-    def __init__(self):
-        key = os.environ.get("ANTHROPIC_API_KEY")
-        self.client = Anthropic(api_key=key)
+class Literature:
+    def __init__(self, path='literature/', chunk_size=1000):
+        self.records = []
+        for paper in os.listdir(path):
+            reader = pypdf.PdfReader(path+paper)
+            paper_text = ' '.join([p.extract_text() for p in reader.pages])
+            chunks = RecursiveCharacterTextSplitter(
+                chunk_size=chunk_size,
+                chunk_overlap=50,
+                length_function=len,
+                separators=["\n\n", "\n", ". ", " ", ""],
+            ).split_text(paper_text)
+            for c in chunks:
+                new_record = {'paper': paper, 'data_type': 'literature', 'text': c}
+                self.records.append(new_record)
 
-    def make_call(self, prompt):
-        message = self.client.messages.create(
-            max_tokens=1024,
-            messages=[
-                {
-                    "role": "user",
-                    "content": prompt,
-                }
-            ],
-            model="claude-opus-5-5",
-        )
-        return " ".join([block.text for block in message.content if block.type=='text'])
+    def all_entries(self):
+        return self.records
+        
 
 
 class MongoDBInterface:
@@ -73,6 +77,15 @@ class MongoDBInterface:
         result = patient_data.find({"patient": patient_name, "text": {"$regex": search_term}})
         return(list(result))
 
+    def retrieve_literature(self, collection='literature'):
+        literature = self.db.get_collection(collection)
+        result = literature.find()
+        return(list(result))
+
+    def add_literature(self, literature_entries, collection='literature'):
+        library = self.db.get_collection(collection)
+        library.insert_many(literature_entries)
+
     def add_data(self, patient_obj, collection='patients'):
         patient_data = self.db.get_collection(collection)
         patient_data.insert_many(patient_obj.get_text_docs())
@@ -81,7 +94,7 @@ class MongoDBInterface:
 
 if __name__ == '__main__':
     db_interface = MongoDBInterface()
-    patient_data = PatientData('patient2')
-    db_interface.add_data(patient_data)
+    all_papers = Literature().all_entries()
+    db_interface.add_literature(all_papers)
 
         
