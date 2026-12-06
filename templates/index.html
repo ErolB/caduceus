@@ -39,7 +39,12 @@
     padding: 14px 24px; display: flex; align-items: center; gap: 24px;
   }
   header h1 { margin: 0; font-size: 18px; white-space: nowrap; }
-  header h1 span { color: var(--muted); font-weight: 400; }
+  #patient-select {
+    font: inherit; font-size: 15px; padding: 8px 10px; cursor: pointer;
+    border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text);
+  }
+  #patient-select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  #patient-select:disabled { opacity: 0.55; cursor: not-allowed; }
   #search-form { flex: 1; display: flex; gap: 8px; }
   #query {
     flex: 1; padding: 10px 14px; font: inherit;
@@ -51,6 +56,23 @@
     border: 0; border-radius: 8px; background: var(--accent); color: #fff;
   }
   #search-form button:disabled, #query:disabled { opacity: 0.55; cursor: not-allowed; }
+
+  /* "Include literature" toggle switch */
+  .toggle { display: flex; align-items: center; gap: 8px; white-space: nowrap; cursor: pointer; user-select: none; }
+  .toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
+  .toggle .track {
+    position: relative; width: 40px; height: 22px; border-radius: 999px;
+    background: #c4ccd5; transition: background 0.15s;
+  }
+  .toggle .track::after {
+    content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px;
+    border-radius: 50%; background: #fff; transition: transform 0.15s;
+  }
+  .toggle input:checked + .track { background: var(--accent); }
+  .toggle input:checked + .track::after { transform: translateX(18px); }
+  .toggle input:focus-visible + .track { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .toggle input:disabled + .track { opacity: 0.55; }
+  .toggle .label { font-size: 14px; color: var(--muted); }
 
   /* ---------- two panels ---------- */
   main {
@@ -102,16 +124,26 @@
 <div id="loading">
   <div class="spinner" id="spinner"></div>
   <h2>Preparing the agent</h2>
-  <p>Loading and embedding records for <strong>{{ patient }}</strong>. This can take a minute.</p>
+  <p>Loading and embedding records for <strong id="loading-patient">{{ patient }}</strong> and the literature collection. This can take a minute.</p>
   <p class="error" id="load-error" hidden></p>
 </div>
 
 <header>
-  <h1>Caduceus <span>· {{ patient }}</span></h1>
+  <h1>Caduceus</h1>
+  <select id="patient-select" aria-label="Patient">
+    {% for name in patients %}
+    <option value="{{ name }}" {% if name == patient %}selected{% endif %}>{{ name }}</option>
+    {% endfor %}
+  </select>
   <form id="search-form" autocomplete="off">
     <input id="query" type="text" placeholder="Ask a question about the patient…" required>
     <button type="submit" id="submit">Ask</button>
   </form>
+  <label class="toggle" title="Let the agent search the medical literature collection as well as the patient's records">
+    <input type="checkbox" id="use-literature" role="switch" checked>
+    <span class="track"></span>
+    <span class="label">Include literature</span>
+  </label>
 </header>
 
 <main>
@@ -132,22 +164,70 @@
 <script>
 const $ = (id) => document.getElementById(id);
 
-/* ---------- loading screen: poll until the agent is built ---------- */
-async function pollStatus() {
+let currentPatient = {{ patient|tojson }};
+let pollToken = 0;   // invalidates an older poll loop when the patient changes
+
+/* ---------- loading screen: poll until the patient's agent is built ---------- */
+function showLoading(name) {
+  $('loading-patient').textContent = name;
+  $('spinner').hidden = false;
+  $('load-error').hidden = true;
+  $('loading').classList.remove('hidden');
+}
+
+async function pollStatus(name, token) {
+  if (token !== pollToken) return;   // the user picked another patient
   try {
-    const res = await fetch('/api/status');
+    const res = await fetch('/api/status?patient=' + encodeURIComponent(name));
     const data = await res.json();
-    if (data.status === 'ready') { $('loading').classList.add('hidden'); $('query').focus(); return; }
-    if (data.status === 'error') {
+    if (token !== pollToken) return;
+    if (data.status === 'ready') {
+      $('loading').classList.add('hidden');
+      $('patient-select').disabled = false;
+      $('query').focus();
+      return;
+    }
+    if (data.status === 'error' || !res.ok) {
       $('spinner').hidden = true;
       $('load-error').hidden = false;
-      $('load-error').textContent = 'The agent could not be built.\n' + data.error + '\nCheck the server log, then restart the app.';
+      $('load-error').textContent = `The agent for ${name} could not be built.\n` +
+        (data.error || '') + '\nCheck the server log, then reload the page to retry.';
       return;
     }
   } catch (e) { /* server not reachable yet; keep polling */ }
-  setTimeout(pollStatus, 1000);
+  setTimeout(() => pollStatus(name, token), 1000);
 }
-pollStatus();
+
+function resetPanels() {
+  $('answer').innerHTML = '<p class="placeholder">Ask a question to see the agent\'s answer here.</p>';
+  $('documents').innerHTML = '<p class="placeholder">Documents the agent retrieved will appear here.</p>';
+  $('doc-count').textContent = '';
+  $('query').value = '';
+}
+
+async function selectPatient(name) {
+  currentPatient = name;
+  history.replaceState(null, '', '?patient=' + encodeURIComponent(name));
+  document.title = 'Caduceus · ' + name;
+  resetPanels();
+  showLoading(name);
+  const token = ++pollToken;
+  try {
+    // ask the server to build this patient's agent if it has not already
+    await fetch('/api/load', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({patient: name}),
+    });
+  } catch (e) { /* pollStatus will report problems */ }
+  pollStatus(name, token);
+}
+
+$('patient-select').addEventListener('change', (e) => selectPatient(e.target.value));
+
+// first load: the server has already started building this patient
+history.replaceState(null, '', '?patient=' + encodeURIComponent(currentPatient));
+pollStatus(currentPatient, pollToken);
 
 /* ---------- minimal, safe markdown rendering for the answer ---------- */
 function escapeHtml(s) {
@@ -230,7 +310,7 @@ $('search-form').addEventListener('submit', async (event) => {
   const question = $('query').value.trim();
   if (!question) return;
 
-  $('query').disabled = $('submit').disabled = true;
+  $('query').disabled = $('submit').disabled = $('use-literature').disabled = $('patient-select').disabled = true;
   $('submit').textContent = 'Thinking…';
   $('answer').innerHTML = '';
   const q = document.createElement('div');
@@ -248,21 +328,45 @@ $('search-form').addEventListener('submit', async (event) => {
     const res = await fetch('/api/query', {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({query: question}),
+      body: JSON.stringify({patient: currentPatient, query: question, use_literature: $('use-literature').checked}),
     });
-    const data = await res.json();
-    if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
-    pending.remove();
+    if (!res.ok) throw new Error((await res.json()).error || `Request failed (${res.status})`);
+
+    // read the NDJSON stream: one event per line
     const body = document.createElement('div');
-    body.innerHTML = renderMarkdown(data.answer || '(The agent returned no text.)');
     $('answer').append(body);
-    renderDocuments(data.documents || []);
+    const reader = res.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = '', answer = '';
+    while (true) {
+      const {value, done} = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, {stream: true});
+      const lines = buffer.split('\n');
+      buffer = lines.pop();                       // keep any incomplete line
+      for (const line of lines) {
+        if (!line) continue;
+        const event = JSON.parse(line);
+        if (event.type === 'token') {
+          pending.remove();
+          answer += event.text;
+          body.innerHTML = renderMarkdown(answer);
+          $('answer').scrollTop = $('answer').scrollHeight;
+        } else if (event.type === 'documents') {
+          renderDocuments(event.documents);
+        } else if (event.type === 'error') {
+          throw new Error(event.error);
+        }
+      }
+    }
+    if (!answer) { pending.remove(); body.textContent = '(The agent returned no text.)'; }
   } catch (err) {
     pending.className = 'error-msg';
     pending.textContent = err.message;
+    $('answer').append(pending);   // re-attach: it is removed once text starts streaming
     $('documents').innerHTML = '';
   } finally {
-    $('query').disabled = $('submit').disabled = false;
+    $('query').disabled = $('submit').disabled = $('use-literature').disabled = $('patient-select').disabled = false;
     $('submit').textContent = 'Ask';
     $('query').focus();
   }
